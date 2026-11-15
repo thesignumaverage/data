@@ -1,0 +1,12 @@
+case_id,company,fate,what,years_after,source_url
+C01,Tyco International,merged or sold,Split into three companies in 2007; merged with Johnson Controls in 2016,5-14,https://en.wikipedia.org/wiki/Tyco_International
+C04,Bear Stearns,failed,Rescued and sold to JPMorgan Chase in March 2008 in the financial crisis,0.4,https://en.wikipedia.org/wiki/Bear_Stearns
+C08,Chesapeake Energy (conduct),failed,Old shares cancelled in its 2020-21 bankruptcy; now Expand Energy,8,https://en.wikipedia.org/wiki/Chesapeake_Energy
+C09,Yahoo,merged or sold,Operating business sold to Verizon in 2017; the rest became Altaba and was wound up,5,https://en.wikipedia.org/wiki/Yahoo!
+C18,CBS,merged or sold,Merged with Viacom in 2019,1,https://en.wikipedia.org/wiki/CBS_Corporation
+C22,Activision Blizzard,merged or sold,Acquired by Microsoft in October 2023,2,https://en.wikipedia.org/wiki/Activision_Blizzard
+C24,Seagen,merged or sold,Acquired by Pfizer in December 2023,1.6,https://en.wikipedia.org/wiki/Seagen
+F001,Nortel Networks,failed,Filed for bankruptcy in January 2009,5,https://en.wikipedia.org/wiki/Nortel
+F005,Comverse Technology,delisted,Delisted from Nasdaq in 2007 after failing to file its accounts,1,https://en.wikipedia.org/wiki/Comverse_Technology
+F009,Dell,merged or sold,Taken private by Michael Dell and Silver Lake in 2013,3,https://en.wikipedia.org/wiki/Dell
+F011,Chesapeake Energy (fraud),failed,Old shares cancelled in its 2020-21 bankruptcy; now Expand Energy,8,https://en.wikipedia.org/wiki/Chesapeake_Energy

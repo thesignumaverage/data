@@ -1,0 +1,37 @@
+case_id,company,ceo,kind,day0,day0_shift_days,shock,leak,car_0_5,car_0_20,car_0_250,car_to_date,rel_recovery_days,rel_censored,raw_recovery_days,raw_censored,days_observed,left_30d,founder,confounded
+C02,Boeing,Harry Stonecipher,conduct,2005-03-07,0,-0.0007,0.0501,0.0015,0.034,0.1957,0.1957,2,0,6,0,5458,yes,no,no
+C03,BP,John Browne (Lord Browne),conduct,2007-05-01,0,0.0011,-0.0221,-0.0009,-0.0213,0.1146,0.1146,1,0,1,0,4917,yes,no,no
+C05,Hewlett-Packard,Mark Hurd,conduct,2010-08-09,0,-0.0862,-0.013,-0.0914,-0.1195,-0.4084,-0.4084,756,1,111,0,4092,yes,no,yes
+C06,Shinhan Financial Group,Shin Sang-hoon,conduct,2010-09-02,0,-0.0794,0.0221,-0.0626,-0.0275,-0.0671,-0.0671,22,0,20,0,4074,yes,no,no
+C07,Best Buy,Brian Dunn,conduct,2012-04-10,0,-0.02,-0.0256,-0.0296,-0.0951,0.118,0.118,58,0,234,0,3671,yes,no,no
+C10,Priceline Group,Darren Huston,conduct,2016-04-28,0,0.0076,0.0065,-0.0625,-0.0609,0.159,0.159,1,0,2,0,2652,yes,no,no
+C11,Barclays,Jes Staley,conduct,2017-04-10,0,0.009,-0.0485,-0.0025,-0.0162,0.0309,0.0309,1,0,1,0,2413,no,no,no
+C12,Wynn Resorts,Steve Wynn,conduct,2018-01-26,0,-0.1994,0.1232,-0.1457,-0.1339,-0.3673,-0.3673,56,0,72,0,2212,yes,yes,no
+C13,Lululemon Athletica,Laurent Potdevin,conduct,2018-02-06,0,0.0315,0.0424,-0.0087,0.0193,0.6541,0.6541,1,0,1,0,2205,yes,no,yes
+C14,ICICI Bank,Chanda Kochhar,conduct,2018-03-28,0,0.0074,-0.0052,-0.0335,-0.0611,0.2062,0.2062,1,0,1,0,2170,no,no,no
+C15,WPP,Martin Sorrell,conduct,2018-04-04,0,-0.0077,0.0179,0.0596,0.0838,-0.3816,-0.3816,2,0,1,0,2166,yes,yes,no
+C16,Intel,Brian Krzanich,conduct,2018-06-21,0,-0.0134,-0.0253,-0.0623,-0.0407,-0.147,-0.147,174,0,168,0,2111,yes,no,yes
+C17,Texas Instruments,Brian Crutcher,conduct,2018-07-18,0,-0.0088,0.0132,-0.035,-0.053,-0.0088,-0.0088,255,0,14,0,2093,yes,no,no
+C19,JD.com,Richard Liu (Liu Qiangdong),conduct,2018-09-04,0,-0.1617,-0.0115,-0.1311,-0.2215,0.0284,0.0284,328,0,207,0,2060,no,yes,no
+C20,McDonald's,Steve Easterbrook,conduct,2019-11-04,0,-0.0115,-0.018,-0.0133,-0.0081,0.0591,0.0591,44,0,2,0,1766,yes,no,no
+C21,Barclays,Jes Staley,conduct,2021-11-01,0,-0.029,-0.0142,-0.0721,-0.1109,-0.2377,-0.2377,48,0,47,0,1264,yes,no,no
+C23,James Hardie Industries,Jack Truong,conduct,2022-01-07,0,-0.0643,-0.0245,-0.0548,-0.0804,-0.4709,-0.4709,756,1,496,0,1217,yes,no,yes
+C25,Tesla,Elon Musk,conduct,2022-05-20,0,-0.0667,-0.0128,0.0147,0.0624,-0.1827,-0.1827,5,0,5,0,1125,no,yes,yes
+C26,BP,Bernard Looney,conduct,2023-09-12,0,-0.0047,0.0187,0.0151,0.0302,-0.3666,-0.3666,2,0,2,0,797,yes,no,no
+C28,Tesla,Elon Musk,conduct,2024-01-08,0,-0.0231,-0.0445,-0.0904,-0.292,0.4882,0.4882,212,0,122,0,716,no,yes,no
+C29,Norfolk Southern,Alan Shaw,conduct,2024-09-09,0,0.0138,0.0251,-0.0517,-0.0765,-0.0698,-0.0698,1,0,1,0,548,yes,no,no
+C30,First American Financial,Kenneth DeGiorgio,conduct,2025-04-03,0,0.0261,0.026,-0.0415,-0.0866,-0.2406,-0.2406,1,0,97,0,406,yes,no,no
+C31,Nvidia,Jensen Huang,conduct,2026-11-09,0,-0.1174,-0.06,,,,-0.1583,4,1,4,1,4,yes,yes,no
+F002,Fannie Mae,Franklin Raines,fraud,2004-09-22,0,-0.0978,-0.0084,-0.1188,-0.0874,-0.5235,-0.5235,756,1,756,1,5572,no,no,no
+F003,American International Group,Maurice (Hank) Greenberg,fraud,2005-03-04,0,0.0003,-0.0544,0.0034,-0.1634,-0.0434,-0.0434,1,0,1,0,5459,yes,no,no
+F004,UnitedHealth Group,William McGuire,fraud,2006-03-20,0,-0.0006,-0.0101,-0.0267,-0.1291,-0.1015,-0.1015,2,0,255,0,5197,no,no,no
+F006,Analog Devices,Jerald Fishman,fraud,2006-03-20,0,0.0045,-0.009,0.0192,0.0407,-0.0747,-0.0747,1,0,2,0,5197,no,no,no
+F007,Total,Christophe de Margerie,fraud,2007-03-21,0,0.009,0.0008,0.034,0.0458,0.2095,0.2095,1,0,1,0,4945,no,no,no
+F008,Marvell Technology Group,Sehat Sutardja,fraud,2007-05-07,0,0.0091,0.0698,-0.02,-0.0932,-0.1418,-0.1418,1,0,1,0,4913,no,yes,no
+F010,Walmart,Mike Duke,fraud,2012-04-23,0,-0.0717,0.0382,-0.0704,0.0628,0.1088,0.1088,18,0,19,0,3662,no,no,no
+F012,Deutsche Bank,Juergen Fitschen (co-CEO),fraud,2012-12-12,0,-0.0202,-0.024,-0.0073,0.0773,-0.1598,-0.1598,10,0,6,0,3501,no,no,no
+F013,Eni,Claudio Descalzi,fraud,2014-09-11,0,-0.0142,-0.019,-0.0121,-0.0832,-0.3018,-0.3018,756,1,756,1,3062,no,no,no
+F014,Tesla,Elon Musk,fraud,2018-08-08,0,-0.0708,0.2441,-0.0984,-0.3006,-0.3635,-0.3635,83,0,341,0,2078,no,yes,yes
+F015,Pilgrim's Pride,Jayson Penn,fraud,2020-06-03,0,-0.1206,-0.0324,-0.0946,-0.2243,-0.1317,-0.1317,482,0,170,0,1621,yes,no,no
+F016,FirstEnergy,Charles (Chuck) Jones,fraud,2020-10-30,0,-0.0594,0.0062,-0.1333,-0.2549,-0.1038,-0.1038,307,0,31,0,1516,yes,no,yes
+F017,Carvana,Ernie Garcia III,fraud,2025-01-02,0,-0.141,-0.0743,-0.0321,0.2119,0.7602,0.7602,8,0,8,0,468,no,yes,no

@@ -1,0 +1,99 @@
+company,ceo,date,reason,list
+Papa John's,John Schnatter,2018-07-11,Not CEO: he had stepped down as CEO in January 2018 and was chairman when the slur report came out; also a remark-type scandal,conduct
+Kohl's,Ashley Buchanan,2025-05-01,"Market value about $1bn, well below $5bn (not re-checked against a report)",conduct
+Nestle,Laurent Freixe,2025-09-01,Not listed on NYSE or Nasdaq (US trading only as OTC ADR NSRGY),conduct
+Starwood Hotels,Steven Heyer,2007-04-02,"Exit announced as over 'management style'; personal-misconduct allegations reported only on 7 Apr 2007, after he had left, so he was not the sitting CEO when the conduct news broke",conduct
+RadioShack,David Edmondson,2006-02-14,Market value about $2.6bn (below $5bn); resume case otherwise fits,conduct
+Tapestry,Jide Zeitlin,2020-07-21,Market value about $3.6bn per CNBC (below $5bn),conduct
+WWE,Vince McMahon,2022-06-15,Market value $4.995bn on the report day per contemporary reporting (just below $5bn); otherwise fits (hush payment over affair with employee),conduct
+Perrigo,Patrick Lockwood-Taylor,2026-06-08,Market value about $2bn (below $5bn),conduct
+Helios Technologies,Josef Matosevic,2024,Market value about $1.5bn (below $5bn; not re-checked),conduct
+Lockheed Martin,Christopher Kubasik,2012-11-09,"Not CEO (president and COO, CEO-designate)",conduct
+NBCUniversal (Comcast),Jeff Shell,2023-04-23,"CEO of a subsidiary, not of the listed company (Comcast)",conduct
+Guess,Paul Marciano,2018-01-31,Not CEO (executive chairman); company also below $5bn,conduct
+Samsonite,Ramesh Tainwala,2018-06-01,"Listed in Hong Kong, not NYSE/Nasdaq",conduct
+DocGo,Anthony Capone,2023-09-15,Market value well below $5bn,conduct
+Astronomer,Andy Byron,2025-07,Private company,conduct
+Galp Energia,Filipe Silva,2025,Not listed on NYSE or Nasdaq,conduct
+Nissan,Carlos Ghosn,2018-11-19,"Not listed on NYSE or Nasdaq (OTC ADR); Ghosn was chairman of Nissan, not CEO",conduct
+Deutsche Post,Klaus Zumwinkel,2008-02-14,Not listed on NYSE or Nasdaq (tax-evasion case otherwise fits),conduct
+Amazon,Jeff Bezos,2019-01-09,"Extramarital affair outside work, no company-policy breach or concealment from the board: not a conduct case under the rules",conduct
+Under Armour,Kevin Plank,2018-11-05,WSJ culture report (strip-club expenses) about the company; company said Plank did not use company funds there: does not name the CEO's own conduct,conduct
+Tyson Foods,John Tyson,2004-03-29,"SEC probe into disclosure of perquisites, mainly to former chairman Don Tyson; disclosure issue, not the CEO's own misconduct",conduct
+Boeing,David Calhoun,2024-04-11,Internal review of jet-use perquisites mis-recorded as business travel (board-required jet use); a disclosure-classification issue first raised in 2023; he had already announced his exit on 25 Mar 2024,conduct
+General Electric,Jeff Immelt,2017-10-30,Spare corporate jet story: Immelt had already retired as CEO,conduct
+Raytheon,William Swanson,2006-04,Plagiarised parts of his management booklet: not among the listed conduct categories; caller to decide,conduct
+Apollo Global Management,Leon Black,2020-10-12,"Payments to Jeffrey Epstein for tax advice: association, not one of the listed conduct categories; later sexual-assault suit (2021) came after he left as CEO",conduct
+L Brands,Leslie Wexner,2019-07,Epstein ties and company-culture reports: not the CEO's own conduct under the listed categories,conduct
+Abercrombie & Fitch,Mike Jeffries,2023-10-03,Not CEO at the time (left 2014),conduct
+Bausch & Lomb,Ronald Zarrella,2002-10,"Market value below $5bn (about $2bn, not re-checked)",conduct
+Martha Stewart Living Omnimedia,Martha Stewart,2002-06,Market value about $1bn (below $5bn),conduct
+ImClone Systems,Samuel Waksal,2002-05/06,"Market value about $1bn or less by spring 2002 (well below $5bn; not re-checked against a report); also he resigned on 22 May 2002 before his own insider trading was widely reported, so not sitting CEO at first report of the trades",conduct
+Hollinger International,Conrad Black,2003-11-17,"Chairman and CEO at the time, but market value about $1bn (well below $5bn; not re-checked); self-dealing payments are closer to the fraud kind",conduct
+Beyond Meat,Ethan Brown,2022-09,Market value below $5bn,conduct
+Credit Suisse,Tidjane Thiam,2019-09,Spying on an executive was ordered by the COO; investigation cleared Thiam: not the CEO's own conduct,conduct
+Tesla,Elon Musk,2018-09-07,"Smoking cannabis on a podcast, legal in California: not illegal conduct (his 'funding secured' tweet is a fraud-kind case)",conduct
+Infosys,Salil Parekh,2019-10-21,Whistleblower allegations of improper accounting practices: fraud kind,conduct
+FirstEnergy,Charles Jones,2020-10-29,Ohio bribery scheme over the company's conduct: fraud kind,conduct
+MSG Entertainment / Sphere,James Dolan,2023,Market value below $5bn (not re-checked),conduct
+Cboe Global Markets,Edward Tilly,2023-09-19,"Shares listed on Cboe BZX, not NYSE or Nasdaq (rule 2); decided 2026-11-14 before any price was downloaded",conduct
+Enron,Kenneth Lay,2001-10-16,"Fraud news (Oct 2001 losses, SEC inquiry 22 Oct) centred on CFO Fastow's partnerships; Lay (chair-CEO again from Aug 2001) not personally accused while CEO and shares near worthless by the time he was; charged 2004 after leaving",fraud
+Enron,Jeffrey Skilling,2001-08-14,"Resigned as CEO 14 Aug 2001, before the fraud became public",fraud
+WorldCom,Bernard Ebbers,2002-03-11,"SEC information request (accounting and loans to Ebbers) did not accuse him of fraud; he resigned 30 Apr 2002, before the $3.8bn fraud was announced (25 Jun 2002)",fraud
+WorldCom,John Sidgmore,2002-06-25,Sitting CEO at the fraud announcement but not accused,fraud
+Tyco International,Dennis Kozlowski,2002-06-03,"First report was a personal sales-tax evasion case on art purchases: conduct, not fraud (for the conduct list); looting charges came Sept 2002 after he left",fraud
+HealthSouth,Richard Scrushy,2003-03-19,"SEC fraud charges against the sitting chair-CEO, but market value about $1.5bn (about 396m shares at $3.91 when trading was halted): below $5bn. Aug 2002 insider-sale questions were personal-trading (conduct) and the company was also below about $5bn",fraud
+Adelphia Communications,John Rigas,2002-03-27,Disclosure of $2.3bn of off-balance-sheet loans to Rigas entities came in an earnings release without accusing Rigas; by the time he was accused (May 2002) market value was far below $5bn; market value at 27 Mar about $4-5bn (uncertain),fraud
+Qwest Communications,Joseph Nacchio,2002-03-11,SEC inquiry into the company's accounting did not accuse Nacchio; he left June 2002; later charges were for insider trading after leaving,fraud
+Computer Associates,Sanjay Kumar,2004-04-21,"Stepped down as chair-CEO after the audit committee review, but the board said it found no wrongdoing by him; indicted Sept 2004 after leaving the CEO post",fraud
+Freddie Mac,Leland Brendsel,2003-06-09,"Retired/ousted the day the shake-up was announced; the board accused president David Glenn, not Brendsel; OFHEO charges against him came after he left",fraud
+Satyam Computer Services,B. Ramalinga Raju,2009-01-07,"Raju was chairman, not CEO; market value about Rs 12,000 crore (about $2.5bn) before the confession: below $5bn",fraud
+Luckin Coffee,Jenny Zhiya Qian,2020-04-02,"First reports (anonymous short report 31 Jan 2020; company disclosure 2 Apr 2020) accused the COO, not the CEO; Qian dismissed later (May 2020)",fraud
+Nikola,Trevor Milton,2020-09-10,"Milton was executive chairman, not CEO (CEO was Mark Russell)",fraud
+MicroStrategy,Michael Saylor,2000-03-20,Restatement (20 Mar 2000) did not personally accuse the CEO; SEC charged Saylor in Dec 2000 when market value was about $1bn (approx): below $5bn,fraud
+Refco,Phillip Bennett,2005-10-10,"CEO accused by the company of hiding $430m, but market value about $1.7-3bn (Bennett's $596m stake was 34% of it): below $5bn",fraud
+Affiliated Computer Services,Mark King,2006-11-27,"Board review found the CEO misdated option memoranda (would qualify), but market value about $4.8bn (98.9m shares; non-affiliate float $4.4bn at end-Dec 2006): below $5bn",fraud
+McAfee,George Samenuk,2006-10-11,Retired after the options review without a personal finding against him; market value about $4.2bn (approx): below $5bn,fraud
+Monster Worldwide,Andrew McKelvey,2006-10-02,Stepped down as chair-CEO citing the options review before any personal accusation; SEC charges 2008 after leaving,fraud
+Maxim Integrated,Jack Gifford,2007-01-31,Special committee found officer grants proper and no self-enrichment; Gifford retired citing health; SEC charges came after he left,fraud
+Research In Motion,Jim Balsillie (co-CEO),2007-03-05,Board options review found no intentional misconduct; Balsillie gave up the chair but was not accused of fraud; OSC case 2009,fraud
+Mercury Interactive,Amnon Landan,2005-11-03,Market value about $3bn (approx): below $5bn,fraud
+Brocade Communications,Gregory Reyes,2005-01-24,Market value below $5bn (approx $1.5bn); charged 2006 after leaving,fraud
+KB Home,Bruce Karatz,2006-11-12,Market value about $4bn (approx): below $5bn,fraud
+Apple,Steve Jobs,2006-10-04,Apple's own investigation said Jobs was aware of favourable grant dates but found no misconduct by him; not accused,fraud
+Vitesse Semiconductor,Louis Tomasetta,2006-03-18,Market value about $1bn: below $5bn,fraud
+Bank of America,Kenneth Lewis,2009-04-23,"NY AG letter (Apr 2009) described federal pressure on Lewis, not a fraud accusation; NY AG sued Lewis Feb 2010 after he retired (31 Dec 2009)",fraud
+Valeant Pharmaceuticals,J. Michael Pearson,2015-10-21,Short-seller and press reports accused the company (Philidor); the CEO was not personally accused,fraud
+Wells Fargo,John Stumpf,2016-09-08,Fake-accounts settlement did not accuse the CEO personally,fraud
+Royal Ahold,Cees van der Hoeven,2003-02-24,Resigned the day the US Foodservice overstatement was announced; not personally accused then; Dutch charges came after he left,fraud
+Royal Dutch Shell,Philip Watts,2004-01-09,Reserves restatement did not accuse Watts at first report; board-commissioned report criticising him came after his ouster (3 Mar 2004),fraud
+Vivendi Universal,Jean-Marie Messier,2002-07-01,Ousted over debt; accounting accusations and SEC charges came after he left,fraud
+Marsh & McLennan,Jeffrey Greenberg,2004-10-14,Spitzer's bid-rigging complaint did not name the CEO,fraud
+Bristol-Myers Squibb,Peter Dolan,2006-09-12,"Fired on the federal monitor's recommendation over the Plavix side deal, but not personally accused of the misleading statements (an SVP was charged)",fraud
+Gemstar-TV Guide,Henry Yuen,2002-04-01,Accounting questions concerned the company; Yuen not personally accused while CEO (removed Nov 2002; SEC charges 2004). Date approximate,fraud
+Super Micro Computer,Charles Liang,2024-08-27,Hindenburg report accused the company and rehired executives; did not accuse the CEO personally of fraud,fraud
+Block,Jack Dorsey,2023-03-23,"Hindenburg report accused the company of inflating metrics; Dorsey named for share sales, not as perpetrator; accuser is a short seller",fraud
+Infosys,Salil Parekh,2019-10-21,"Accusers were anonymous whistleblowers, not a regulator, prosecutor, board or news investigation; board later cleared him",fraud
+ICICI Bank,Chanda Kochhar,2018-03-29,"Allegation is a conflict of interest benefiting her husband (personal benefit): looks like conduct, not fraud; pass to the conduct list to decide",fraud
+Chesapeake Energy,Aubrey McClendon,2012-04-18,"Reuters report on undisclosed personal loans against his well stakes is personal conduct (for the conduct list); his fraud-type case (bid-rigging, 25 Jun 2012) is included",fraud
+Shinhan Financial Group,Shin Sang-hoon,2010-09-02,Accused by the group's bank of embezzlement and breach of trust: personal use of company money (conduct),fraud
+Sociedad Quimica y Minera (SQM),Patricio Contesse,2015-03-16,Chilean political-finance case; could not establish the first report tying the CEO or a market value of at least $5bn,fraud
+Lordstown Motors,Steve Burns,2021-03-12,Market value about $2-3bn (approx): below $5bn,fraud
+Freedom Holding,Timur Turlov,2023-08-15,Market value about $4.5bn (approx): below $5bn,fraud
+Icahn Enterprises,Carl Icahn,2023-05-02,"Icahn was chairman and controlling holder, not CEO",fraud
+Volkswagen,Martin Winterkorn,2015-09-18,No NYSE or Nasdaq listing (OTC ADRs only),fraud
+Wirecard,Markus Braun,2019-01-30,No NYSE or Nasdaq listing,fraud
+Nissan Motor,Carlos Ghosn,2018-11-19,"No NYSE or Nasdaq listing; Ghosn was chairman, not CEO",fraud
+UnitedHealth Group,Andrew Witty,2025-05-13,DOJ Medicare probe reports did not accuse the CEO; he had stepped down,fraud
+Tesla,Elon Musk,2025-01-14,"SEC suit over late disclosure of his Twitter stake concerns Twitter, not Tesla's business",fraud
+Countrywide Financial,Angelo Mozilo,2009-06-04,SEC charges came after Countrywide was acquired and he had left,fraud
+Lehman Brothers,Richard Fuld,2010-03-11,Examiner's report came after bankruptcy; shares no longer listed,fraud
+Siemens,Klaus Kleinfeld,2006-11-15,Bribery raids; CEO not personally accused,fraud
+Barclays,Bob Diamond,2012-06-27,Libor settlement did not accuse the CEO personally,fraud
+Elan,Donal Geaney,2002-01-30,WSJ questions about joint-venture accounting did not accuse the CEO personally,fraud
+ImClone Systems,Samuel Waksal,2002-06-12,Insider tipping is personal conduct; market value about $2bn: below $5bn,fraud
+Hollinger International,Conrad Black,2003-11-17,Misuse of company money (conduct); market value about $1.3bn: below $5bn,fraud
+Mechel,Igor Zyuzin,2008-07-24,"Zyuzin was chairman (not confirmed as CEO); accusation came in remarks by Prime Minister Putin, not a formal charge",fraud
+Rio Tinto,Sam Walsh,2017-03-01,Simandou bribery charges came after he had left as CEO,fraud
+Petrobras,Maria das Gracas Foster,2014-11-01,Car Wash corruption case; CEO not personally accused. Date approximate,fraud
+iQIYI,Yu Gong,2020-04-07,"Short report accused the company, not the CEO personally",fraud
