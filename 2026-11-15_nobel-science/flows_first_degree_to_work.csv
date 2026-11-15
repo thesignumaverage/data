@@ -1,0 +1,107 @@
+first_degree_country,work_country,prizes
+Argentina,Argentina,1.5
+Argentina,United Kingdom,0.333
+Australia,Australia,2.333
+Australia,USA,0.333
+Australia,United Kingdom,1.333
+Austria,Austria,5.167
+Austria,Germany,2.333
+Austria,Switzerland,0.5
+Austria,United Kingdom,1.0
+Belgium,Belgium,2.833
+Belgium,France,1.0
+Belgium,USA,1.333
+Canada,Canada,1.75
+Canada,USA,8.417
+China,China,0.5
+China,USA,1.0
+Czech Republic,Switzerland,0.5
+Czech Republic,USA,0.5
+Denmark,Denmark,5.667
+Egypt,USA,1.0
+Estonia,Germany,1.0
+Finland,Finland,1.0
+Finland,Sweden,0.333
+Finland,USA,0.5
+France,Algeria,1.0
+France,Austria,0.5
+France,France,19.417
+France,Germany,1.0
+France,Sweden,0.5
+France,Switzerland,1.0
+France,Tunisia,1.0
+France,USA,3.75
+Germany,Canada,1.0
+Germany,France,1.5
+Germany,Germany,35.25
+Germany,Sweden,0.5
+Germany,Switzerland,2.25
+Germany,USA,6.417
+Germany,United Kingdom,2.5
+Hungary,Austria,0.333
+Hungary,Denmark,1.0
+Hungary,Germany,1.0
+Hungary,Hungary,1.0
+Hungary,USA,1.833
+India,India,2.0
+India,USA,0.333
+India,United Kingdom,0.833
+Ireland,USA,0.25
+Ireland,United Kingdom,0.5
+Israel,Israel,1.5
+Israel,USA,1.833
+Israel,United Kingdom,0.333
+Italy,Italy,2.5
+Italy,Switzerland,0.5
+Italy,USA,3.167
+Japan,Japan,8.917
+Japan,Switzerland,1.0
+Japan,USA,1.75
+Mexico,USA,0.333
+Netherlands,Indonesia,0.5
+Netherlands,Netherlands,8.167
+Netherlands,Switzerland,0.833
+Netherlands,USA,1.0
+New Zealand,Canada,1.0
+New Zealand,USA,0.333
+Norway,Norway,1.5
+Norway,USA,2.75
+Pakistan,USA,0.333
+Pakistan,United Kingdom,0.333
+Poland,Germany,2.5
+Poland,USA,0.333
+Portugal,Portugal,0.5
+Romania,USA,0.333
+Russia,Russia,6.25
+Russia,USA,1.0
+Russia,United Kingdom,1.0
+South Africa,USA,0.5
+South Africa,United Kingdom,1.333
+Spain,Spain,0.5
+Spain,USA,0.5
+Sweden,Denmark,0.5
+Sweden,Germany,1.0
+Sweden,Sweden,10.167
+Sweden,USA,0.25
+Sweden,United Kingdom,0.333
+Switzerland,Australia,0.5
+Switzerland,France,2.0
+Switzerland,Germany,3.333
+Switzerland,Hungary,1.0
+Switzerland,Switzerland,8.417
+Switzerland,USA,1.0
+Taiwan,USA,0.333
+Turkey,USA,0.333
+USA,Australia,0.25
+USA,Denmark,0.667
+USA,Germany,0.833
+USA,Israel,0.5
+USA,USA,141.667
+USA,United Kingdom,1.417
+Ukraine,France,0.5
+United Kingdom,Australia,0.333
+United Kingdom,Canada,1.333
+United Kingdom,Czech Republic,1.0
+United Kingdom,India,1.0
+United Kingdom,USA,9.917
+United Kingdom,United Kingdom,41.75

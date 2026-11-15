@@ -1,0 +1,217 @@
+period,region,share,stage
+1901-19,Africa,0.0,birth
+1901-19,Asia,0.0204,birth
+1901-19,Canada,0.0,birth
+1901-19,Europe,0.9286,birth
+1901-19,Latin America,0.0,birth
+1901-19,Oceania,0.0306,birth
+1901-19,Other,0.0,birth
+1901-19,US,0.0204,birth
+1920-39,Africa,0.0,birth
+1920-39,Asia,0.037,birth
+1920-39,Canada,0.0093,birth
+1920-39,Europe,0.8148,birth
+1920-39,Latin America,0.0,birth
+1920-39,Oceania,0.0,birth
+1920-39,Other,0.0,birth
+1920-39,US,0.1389,birth
+1940-59,Africa,0.0196,birth
+1940-59,Asia,0.0458,birth
+1940-59,Canada,0.0196,birth
+1940-59,Europe,0.6471,birth
+1940-59,Latin America,0.0098,birth
+1940-59,Oceania,0.0065,birth
+1940-59,Other,0.0,birth
+1940-59,US,0.2516,birth
+1960-79,Africa,0.0211,birth
+1960-79,Asia,0.0317,birth
+1960-79,Canada,0.007,birth
+1960-79,Europe,0.5176,birth
+1960-79,Latin America,0.007,birth
+1960-79,Oceania,0.027,birth
+1960-79,Other,0.007,birth
+1960-79,US,0.3815,birth
+1980-99,Africa,0.0167,birth
+1980-99,Asia,0.0562,birth
+1980-99,Canada,0.0698,birth
+1980-99,Europe,0.3854,birth
+1980-99,Latin America,0.0125,birth
+1980-99,Oceania,0.0062,birth
+1980-99,Other,0.0,birth
+1980-99,US,0.4531,birth
+2000-26,Africa,0.0093,birth
+2000-26,Asia,0.1297,birth
+2000-26,Canada,0.0256,birth
+2000-26,Europe,0.3649,birth
+2000-26,Latin America,0.0,birth
+2000-26,Oceania,0.0155,birth
+2000-26,Other,0.0109,birth
+2000-26,US,0.4441,birth
+1901-19,Africa,0.0,first_degree
+1901-19,Asia,0.0,first_degree
+1901-19,Canada,0.0,first_degree
+1901-19,Europe,0.9278,first_degree
+1901-19,Latin America,0.0,first_degree
+1901-19,Oceania,0.0309,first_degree
+1901-19,US,0.0412,first_degree
+1920-39,Africa,0.0,first_degree
+1920-39,Asia,0.0185,first_degree
+1920-39,Canada,0.0093,first_degree
+1920-39,Europe,0.8333,first_degree
+1920-39,Latin America,0.0,first_degree
+1920-39,Oceania,0.0,first_degree
+1920-39,US,0.1389,first_degree
+1940-59,Africa,0.0,first_degree
+1940-59,Asia,0.0392,first_degree
+1940-59,Canada,0.0,first_degree
+1940-59,Europe,0.6111,first_degree
+1940-59,Latin America,0.0098,first_degree
+1940-59,Oceania,0.0065,first_degree
+1940-59,US,0.3333,first_degree
+1960-79,Africa,0.007,first_degree
+1960-79,Asia,0.0176,first_degree
+1960-79,Canada,0.0106,first_degree
+1960-79,Europe,0.5258,first_degree
+1960-79,Latin America,0.0141,first_degree
+1960-79,Oceania,0.0188,first_degree
+1960-79,US,0.4061,first_degree
+1980-99,Africa,0.025,first_degree
+1980-99,Asia,0.0417,first_degree
+1980-99,Canada,0.0729,first_degree
+1980-99,Europe,0.3604,first_degree
+1980-99,Latin America,0.0083,first_degree
+1980-99,Oceania,0.0062,first_degree
+1980-99,US,0.4854,first_degree
+2000-26,Africa,0.0031,first_degree
+2000-26,Asia,0.1273,first_degree
+2000-26,Canada,0.0285,first_degree
+2000-26,Europe,0.3519,first_degree
+2000-26,Latin America,0.0,first_degree
+2000-26,Oceania,0.0154,first_degree
+2000-26,US,0.4738,first_degree
+1901-19,Asia,0.0,doctorate
+1901-19,Canada,0.0,doctorate
+1901-19,Europe,0.9747,doctorate
+1901-19,Latin America,0.0,doctorate
+1901-19,Oceania,0.0,doctorate
+1901-19,US,0.0253,doctorate
+1920-39,Asia,0.0,doctorate
+1920-39,Canada,0.0103,doctorate
+1920-39,Europe,0.8557,doctorate
+1920-39,Latin America,0.0,doctorate
+1920-39,Oceania,0.0,doctorate
+1920-39,US,0.134,doctorate
+1940-59,Asia,0.0217,doctorate
+1940-59,Canada,0.0,doctorate
+1940-59,Europe,0.5776,doctorate
+1940-59,Latin America,0.0108,doctorate
+1940-59,Oceania,0.0,doctorate
+1940-59,US,0.3899,doctorate
+1960-79,Asia,0.0087,doctorate
+1960-79,Canada,0.0075,doctorate
+1960-79,Europe,0.5124,doctorate
+1960-79,Latin America,0.0149,doctorate
+1960-79,Oceania,0.0,doctorate
+1960-79,US,0.4565,doctorate
+1980-99,Asia,0.0064,doctorate
+1980-99,Canada,0.0256,doctorate
+1980-99,Europe,0.3686,doctorate
+1980-99,Latin America,0.0043,doctorate
+1980-99,Oceania,0.0064,doctorate
+1980-99,US,0.5887,doctorate
+2000-26,Asia,0.0969,doctorate
+2000-26,Canada,0.0072,doctorate
+2000-26,Europe,0.3082,doctorate
+2000-26,Latin America,0.0,doctorate
+2000-26,Oceania,0.0,doctorate
+2000-26,US,0.5877,doctorate
+1901-19,Africa,0.0204,work
+1901-19,Asia,0.0204,work
+1901-19,Canada,0.0204,work
+1901-19,Europe,0.8776,work
+1901-19,Latin America,0.0,work
+1901-19,Oceania,0.0,work
+1901-19,US,0.0612,work
+1920-39,Africa,0.0185,work
+1920-39,Asia,0.0278,work
+1920-39,Canada,0.0185,work
+1920-39,Europe,0.7963,work
+1920-39,Latin America,0.0,work
+1920-39,Oceania,0.0,work
+1920-39,US,0.1389,work
+1940-59,Africa,0.0,work
+1940-59,Asia,0.0196,work
+1940-59,Canada,0.0,work
+1940-59,Europe,0.5425,work
+1940-59,Latin America,0.0098,work
+1940-59,Oceania,0.0,work
+1940-59,US,0.4281,work
+1960-79,Africa,0.0,work
+1960-79,Asia,0.0082,work
+1960-79,Canada,0.0141,work
+1960-79,Europe,0.4261,work
+1960-79,Latin America,0.0141,work
+1960-79,Oceania,0.0117,work
+1960-79,US,0.5258,work
+1980-99,Africa,0.0,work
+1980-99,Asia,0.0188,work
+1980-99,Canada,0.0167,work
+1980-99,Europe,0.2677,work
+1980-99,Latin America,0.0,work
+1980-99,Oceania,0.0125,work
+1980-99,US,0.6844,work
+2000-26,Africa,0.0,work
+2000-26,Asia,0.0864,work
+2000-26,Canada,0.0069,work
+2000-26,Europe,0.2539,work
+2000-26,Latin America,0.0,work
+2000-26,Oceania,0.0147,work
+2000-26,US,0.6381,work
+1901-19,Africa,0.0,award
+1901-19,Asia,0.0,award
+1901-19,Canada,0.0,award
+1901-19,Europe,0.9388,award
+1901-19,Latin America,0.0,award
+1901-19,Oceania,0.0,award
+1901-19,Other,0.0,award
+1901-19,US,0.0612,award
+1920-39,Africa,0.0185,award
+1920-39,Asia,0.0185,award
+1920-39,Canada,0.0185,award
+1920-39,Europe,0.787,award
+1920-39,Latin America,0.0,award
+1920-39,Oceania,0.0,award
+1920-39,Other,0.0,award
+1920-39,US,0.1574,award
+1940-59,Africa,0.0,award
+1940-59,Asia,0.0,award
+1940-59,Canada,0.0,award
+1940-59,Europe,0.5033,award
+1940-59,Latin America,0.0098,award
+1940-59,Oceania,0.0,award
+1940-59,Other,0.0,award
+1940-59,US,0.4869,award
+1960-79,Africa,0.0,award
+1960-79,Asia,0.0047,award
+1960-79,Canada,0.0141,award
+1960-79,Europe,0.4143,award
+1960-79,Latin America,0.0141,award
+1960-79,Oceania,0.0117,award
+1960-79,Other,0.0,award
+1960-79,US,0.5411,award
+1980-99,Africa,0.0,award
+1980-99,Asia,0.0062,award
+1980-99,Canada,0.0167,award
+1980-99,Europe,0.2865,award
+1980-99,Latin America,0.0,award
+1980-99,Oceania,0.0,award
+1980-99,Other,0.0,award
+1980-99,US,0.6906,award
+2000-26,Africa,0.0,award
+2000-26,Asia,0.091,award
+2000-26,Canada,0.0147,award
+2000-26,Europe,0.2361,award
+2000-26,Latin America,0.0,award
+2000-26,Oceania,0.0147,award
+2000-26,Other,0.0093,award
+2000-26,US,0.6343,award

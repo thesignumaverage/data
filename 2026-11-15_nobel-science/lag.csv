@@ -1,0 +1,770 @@
+laureate_id,name,year,category,work_start,lag
+160,Jacobus H. van 't Hoff,1901,Chemistry,1884,17
+1,Wilhelm Conrad Röntgen,1901,Physics,1895,6
+293,Emil von Behring,1901,Physiology or Medicine,1890,11
+161,Emil Fischer,1902,Chemistry,1884,18
+2,Hendrik A. Lorentz,1902,Physics,1892,10
+3,Pieter Zeeman,1902,Physics,1896,6
+294,Ronald Ross,1902,Physiology or Medicine,1895,7
+162,Svante Arrhenius,1903,Chemistry,1882,21
+4,Henri Becquerel,1903,Physics,1896,7
+6,Marie Curie,1903,Physics,1897,6
+5,Pierre Curie,1903,Physics,1897,6
+295,Niels Ryberg Finsen,1903,Physiology or Medicine,1893,10
+163,Sir William Ramsay,1904,Chemistry,1894,10
+8,Lord Rayleigh,1904,Physics,1882,22
+296,Ivan Pavlov,1904,Physiology or Medicine,1891,13
+164,Adolf von Baeyer,1905,Chemistry,1875,30
+9,Philipp Lenard,1905,Physics,1892,13
+297,Robert Koch,1905,Physiology or Medicine,1880,25
+165,Henri Moissan,1906,Chemistry,1884,22
+10,J.J. Thomson,1906,Physics,1895,11
+298,Camillo Golgi,1906,Physiology or Medicine,1872,34
+299,Santiago Ramón y Cajal,1906,Physiology or Medicine,1887,19
+166,Eduard Buchner,1907,Chemistry,1896,11
+11,Albert A. Michelson,1907,Physics,1883,24
+300,Alphonse Laveran,1907,Physiology or Medicine,1878,29
+167,Ernest Rutherford,1908,Chemistry,1898,10
+12,Gabriel Lippmann,1908,Physics,1886,22
+301,Ilya Mechnikov,1908,Physiology or Medicine,1888,20
+302,Paul Ehrlich,1908,Physiology or Medicine,1896,12
+168,Wilhelm Ostwald,1909,Chemistry,1887,22
+14,Ferdinand Braun,1909,Physics,1898,11
+13,Guglielmo Marconi,1909,Physics,1896,13
+303,Theodor Kocher,1909,Physiology or Medicine,1872,37
+169,Otto Wallach,1910,Chemistry,1889,21
+15,Johannes Diderik van der Waals,1910,Physics,1873,37
+304,Albrecht Kossel,1910,Physiology or Medicine,1883,27
+6,Marie Curie,1911,Chemistry,1902,9
+16,Wilhelm Wien,1911,Physics,1890,21
+305,Allvar Gullstrand,1911,Physiology or Medicine,1890,21
+173,Paul Sabatier,1912,Chemistry,1897,15
+172,Victor Grignard,1912,Chemistry,1899,13
+17,Gustaf Dalén,1912,Physics,1906,6
+306,Alexis Carrel,1912,Physiology or Medicine,1906,6
+174,Alfred Werner,1913,Chemistry,1893,20
+18,Heike Kamerlingh Onnes,1913,Physics,1882,31
+307,Charles Richet,1913,Physiology or Medicine,1901,12
+175,Theodore W. Richards,1914,Chemistry,1887,27
+19,Max von Laue,1914,Physics,1912,2
+308,Robert Bárány,1914,Physiology or Medicine,1903,11
+176,Richard Willstätter,1915,Chemistry,1905,10
+21,Lawrence Bragg,1915,Physics,1912,3
+20,William Bragg,1915,Physics,1912,3
+22,Charles Glover Barkla,1917,Physics,1902,15
+177,Fritz Haber,1918,Chemistry,1904,14
+23,Max Planck,1918,Physics,1900,18
+24,Johannes Stark,1919,Physics,1913,6
+309,Jules Bordet,1919,Physiology or Medicine,1894,25
+178,Walther Nernst,1920,Chemistry,1905,15
+25,Charles Edouard Guillaume,1920,Physics,1896,24
+310,August Krogh,1920,Physiology or Medicine,1916,4
+179,Frederick Soddy,1921,Chemistry,1904,17
+26,Albert Einstein,1921,Physics,1905,16
+180,Francis W. Aston,1922,Chemistry,1919,3
+27,Niels Bohr,1922,Physics,1913,9
+311,Archibald V. Hill,1922,Physiology or Medicine,1920,2
+312,Otto Meyerhof,1922,Physiology or Medicine,1913,9
+181,Fritz Pregl,1923,Chemistry,1910,13
+28,Robert A. Millikan,1923,Physics,1909,14
+313,Frederick G. Banting,1923,Physiology or Medicine,1921,2
+314,John Macleod,1923,Physiology or Medicine,1921,2
+29,Manne Siegbahn,1924,Physics,1914,10
+315,Willem Einthoven,1924,Physiology or Medicine,1901,23
+182,Richard Zsigmondy,1925,Chemistry,1908,17
+31,Gustav Hertz,1925,Physics,1912,13
+30,James Franck,1925,Physics,1912,13
+183,The Svedberg,1926,Chemistry,1906,20
+32,Jean Baptiste Perrin,1926,Physics,1908,18
+316,Johannes Fibiger,1926,Physiology or Medicine,1907,19
+184,Heinrich Wieland,1927,Chemistry,1912,15
+33,Arthur H. Compton,1927,Physics,1922,5
+34,C.T.R. Wilson,1927,Physics,1895,32
+317,Julius Wagner-Jauregg,1927,Physiology or Medicine,1917,10
+185,Adolf Windaus,1928,Chemistry,1915,13
+35,Owen Willans Richardson,1928,Physics,1900,28
+318,Charles Nicolle,1928,Physiology or Medicine,1909,19
+186,Arthur Harden,1929,Chemistry,1905,24
+187,Hans von Euler-Chelpin,1929,Chemistry,1905,24
+36,Louis de Broglie,1929,Physics,1923,6
+319,Christiaan Eijkman,1929,Physiology or Medicine,1888,41
+320,Sir Frederick Hopkins,1929,Physiology or Medicine,1906,23
+188,Hans Fischer,1930,Chemistry,1921,9
+37,Sir Chandrasekhara Venkata Raman,1930,Physics,1928,2
+321,Karl Landsteiner,1930,Physiology or Medicine,1900,30
+189,Carl Bosch,1931,Chemistry,1909,22
+190,Friedrich Bergius,1931,Chemistry,1910,21
+322,Otto Warburg,1931,Physiology or Medicine,1924,7
+191,Irving Langmuir,1932,Chemistry,1913,19
+38,Werner Heisenberg,1932,Physics,1925,7
+324,Edgar Adrian,1932,Physiology or Medicine,1925,7
+323,Sir Charles Sherrington,1932,Physiology or Medicine,1895,37
+39,Erwin Schrödinger,1933,Physics,1926,7
+40,Paul A.M. Dirac,1933,Physics,1925,8
+325,Thomas H. Morgan,1933,Physiology or Medicine,1910,23
+192,Harold C. Urey,1934,Chemistry,1931,3
+326,George H. Whipple,1934,Physiology or Medicine,1921,13
+327,George R. Minot,1934,Physiology or Medicine,1925,9
+328,William P. Murphy,1934,Physiology or Medicine,1925,9
+193,Frédéric Joliot,1935,Chemistry,1933,2
+194,Irène Joliot-Curie,1935,Chemistry,1933,2
+41,James Chadwick,1935,Physics,1932,3
+329,Hans Spemann,1935,Physiology or Medicine,1919,16
+195,Peter Debye,1936,Chemistry,1914,22
+43,Carl D. Anderson,1936,Physics,1932,4
+42,Victor F. Hess,1936,Physics,1911,25
+331,Otto Loewi,1936,Physiology or Medicine,1921,15
+330,Sir Henry Dale,1936,Physiology or Medicine,1914,22
+196,Norman Haworth,1937,Chemistry,1925,12
+197,Paul Karrer,1937,Chemistry,1926,11
+44,Clinton Davisson,1937,Physics,1925,12
+45,George Paget Thomson,1937,Physics,1927,10
+332,Albert Szent-Györgyi,1937,Physiology or Medicine,1930,7
+198,Richard Kuhn,1938,Chemistry,1929,9
+46,Enrico Fermi,1938,Physics,1934,4
+333,Corneille Heymans,1938,Physiology or Medicine,1924,14
+199,Adolf Butenandt,1939,Chemistry,1929,10
+200,Leopold Ruzicka,1939,Chemistry,1929,10
+47,Ernest Lawrence,1939,Physics,1929,10
+334,Gerhard Domagk,1939,Physiology or Medicine,1932,7
+201,George de Hevesy,1943,Chemistry,1913,30
+48,Otto Stern,1943,Physics,1923,20
+336,Edward A. Doisy,1943,Physiology or Medicine,1936,7
+335,Henrik Dam,1943,Physiology or Medicine,1929,14
+202,Otto Hahn,1944,Chemistry,1938,6
+49,Isidor Isaac Rabi,1944,Physics,1937,7
+338,Herbert S. Gasser,1944,Physiology or Medicine,1921,23
+337,Joseph Erlanger,1944,Physiology or Medicine,1921,23
+203,Artturi Virtanen,1945,Chemistry,1925,20
+50,Wolfgang Pauli,1945,Physics,1924,21
+340,Ernst B. Chain,1945,Physiology or Medicine,1939,6
+339,Sir Alexander Fleming,1945,Physiology or Medicine,1928,17
+341,Sir Howard Florey,1945,Physiology or Medicine,1939,6
+204,James B. Sumner,1946,Chemistry,1917,29
+205,John H. Northrop,1946,Chemistry,1929,17
+206,Wendell M. Stanley,1946,Chemistry,1932,14
+51,Percy W. Bridgman,1946,Physics,1908,38
+342,Hermann J. Muller,1946,Physiology or Medicine,1926,20
+207,Sir Robert Robinson,1947,Chemistry,1930,17
+52,Edward V. Appleton,1947,Physics,1924,23
+345,Bernardo Houssay,1947,Physiology or Medicine,1919,28
+343,Carl Cori,1947,Physiology or Medicine,1931,16
+344,Gerty Cori,1947,Physiology or Medicine,1931,16
+208,Arne Tiselius,1948,Chemistry,1925,23
+53,Patrick M.S. Blackett,1948,Physics,1924,24
+346,Paul Müller,1948,Physiology or Medicine,1935,13
+209,William F. Giauque,1949,Chemistry,1926,23
+54,Hideki Yukawa,1949,Physics,1934,15
+348,Egas Moniz,1949,Physiology or Medicine,1935,14
+347,Walter Hess,1949,Physiology or Medicine,1925,24
+211,Kurt Alder,1950,Chemistry,1928,22
+210,Otto Diels,1950,Chemistry,1928,22
+55,Cecil Powell,1950,Physics,1938,12
+349,Edward C. Kendall,1950,Physiology or Medicine,1930,20
+351,Philip S. Hench,1950,Physiology or Medicine,1948,2
+350,Tadeus Reichstein,1950,Physiology or Medicine,1934,16
+212,Edwin M. McMillan,1951,Chemistry,1940,11
+213,Glenn T. Seaborg,1951,Chemistry,1940,11
+57,Ernest T.S. Walton,1951,Physics,1932,19
+56,John Cockcroft,1951,Physics,1928,23
+352,Max Theiler,1951,Physiology or Medicine,1930,21
+214,Archer J.P. Martin,1952,Chemistry,1940,12
+215,Richard L.M. Synge,1952,Chemistry,1938,14
+59,E. M. Purcell,1952,Physics,1945,7
+58,Felix Bloch,1952,Physics,1945,7
+353,Selman A. Waksman,1952,Physiology or Medicine,1943,9
+216,Hermann Staudinger,1953,Chemistry,1926,27
+60,Frits Zernike,1953,Physics,1930,23
+355,Fritz Lipmann,1953,Physiology or Medicine,1945,8
+354,Hans Krebs,1953,Physiology or Medicine,1937,16
+217,Linus Pauling,1954,Chemistry,1928,26
+61,Max Born,1954,Physics,1926,28
+62,Walther Bothe,1954,Physics,1924,30
+358,Frederick C. Robbins,1954,Physiology or Medicine,1948,6
+356,John F. Enders,1954,Physiology or Medicine,1948,6
+357,Thomas H. Weller,1954,Physiology or Medicine,1948,6
+218,Vincent du Vigneaud,1955,Chemistry,1946,9
+64,Polykarp Kusch,1955,Physics,1947,8
+63,Willis E. Lamb,1955,Physics,1947,8
+359,Hugo Theorell,1955,Physiology or Medicine,1937,18
+220,Nikolay Semenov,1956,Chemistry,1926,30
+219,Sir Cyril Hinshelwood,1956,Chemistry,1921,35
+66,John Bardeen,1956,Physics,1945,11
+67,Walter H. Brattain,1956,Physics,1945,11
+65,William B. Shockley,1956,Physics,1945,11
+360,André F. Cournand,1956,Physiology or Medicine,1936,20
+362,Dickinson W. Richards,1956,Physiology or Medicine,1936,20
+361,Werner Forssmann,1956,Physiology or Medicine,1929,27
+221,Lord Todd,1957,Chemistry,1944,13
+68,Chen Ning Yang,1957,Physics,1956,1
+69,Tsung-Dao Lee,1957,Physics,1956,1
+363,Daniel Bovet,1957,Physiology or Medicine,1937,20
+222,Frederick Sanger,1958,Chemistry,1943,15
+71,Igor Y. Tamm,1958,Physics,1937,21
+721,Il´ja M. Frank,1958,Physics,1937,21
+70,Pavel A. Cherenkov,1958,Physics,1934,24
+365,Edward Tatum,1958,Physiology or Medicine,1937,21
+364,George Beadle,1958,Physiology or Medicine,1937,21
+366,Joshua Lederberg,1958,Physiology or Medicine,1947,11
+223,Jaroslav Heyrovsky,1959,Chemistry,1922,37
+72,Emilio Segrè,1959,Physics,1955,4
+73,Owen Chamberlain,1959,Physics,1955,4
+368,Arthur Kornberg,1959,Physiology or Medicine,1955,4
+367,Severo Ochoa,1959,Physiology or Medicine,1955,4
+224,Willard F. Libby,1960,Chemistry,1946,14
+74,Donald A. Glaser,1960,Physics,1952,8
+370,Peter Medawar,1960,Physiology or Medicine,1951,9
+369,Sir Frank Macfarlane Burnet,1960,Physiology or Medicine,1949,11
+225,Melvin Calvin,1961,Chemistry,1946,15
+75,Robert Hofstadter,1961,Physics,1953,8
+76,Rudolf Mössbauer,1961,Physics,1957,4
+371,Georg von Békésy,1961,Physiology or Medicine,1928,33
+227,John C. Kendrew,1962,Chemistry,1949,13
+226,Max F. Perutz,1962,Chemistry,1937,25
+77,Lev Landau,1962,Physics,1941,21
+372,Francis Crick,1962,Physiology or Medicine,1951,11
+373,James Watson,1962,Physiology or Medicine,1951,11
+374,Maurice Wilkins,1962,Physiology or Medicine,1950,12
+229,Giulio Natta,1963,Chemistry,1954,9
+228,Karl Ziegler,1963,Chemistry,1953,10
+78,Eugene Wigner,1963,Physics,1930,33
+80,J. Hans D. Jensen,1963,Physics,1949,14
+79,Maria Goeppert Mayer,1963,Physics,1948,15
+376,Alan Hodgkin,1963,Physiology or Medicine,1945,18
+377,Andrew Huxley,1963,Physiology or Medicine,1946,17
+375,Sir John Eccles,1963,Physiology or Medicine,1952,11
+230,Dorothy Crowfoot Hodgkin,1964,Chemistry,1934,30
+83,Aleksandr M. Prokhorov,1964,Physics,1952,12
+81,Charles H. Townes,1964,Physics,1951,13
+82,Nicolay G. Basov,1964,Physics,1952,12
+379,Feodor Lynen,1964,Physiology or Medicine,1951,13
+378,Konrad Bloch,1964,Physiology or Medicine,1946,18
+231,Robert B. Woodward,1965,Chemistry,1941,24
+85,Julian Schwinger,1965,Physics,1947,18
+86,Richard P. Feynman,1965,Physics,1947,18
+84,Sin-Itiro Tomonaga,1965,Physics,1943,22
+381,André Lwoff,1965,Physiology or Medicine,1949,16
+380,François Jacob,1965,Physiology or Medicine,1950,15
+382,Jacques Monod,1965,Physiology or Medicine,1945,20
+232,Robert S. Mulliken,1966,Chemistry,1928,38
+87,Alfred Kastler,1966,Physics,1949,17
+384,Charles B. Huggins,1966,Physiology or Medicine,1939,27
+383,Peyton Rous,1966,Physiology or Medicine,1909,57
+235,George Porter,1967,Chemistry,1949,18
+233,Manfred Eigen,1967,Chemistry,1953,14
+234,Ronald G.W. Norrish,1967,Chemistry,1949,18
+88,Hans Bethe,1967,Physics,1938,29
+387,George Wald,1967,Physiology or Medicine,1934,33
+386,Keffer Hartline,1967,Physiology or Medicine,1931,36
+385,Ragnar Granit,1967,Physiology or Medicine,1940,27
+236,Lars Onsager,1968,Chemistry,1928,40
+89,Luis Alvarez,1968,Physics,1954,14
+389,H. Gobind Khorana,1968,Physiology or Medicine,1960,8
+390,Marshall W. Nirenberg,1968,Physiology or Medicine,1959,9
+388,Robert W. Holley,1968,Physiology or Medicine,1958,10
+237,Derek Barton,1969,Chemistry,1949,20
+238,Odd Hassel,1969,Chemistry,1930,39
+678,Jan Tinbergen,1969,Economic Sciences,1929,40
+677,Ragnar Frisch,1969,Economic Sciences,1926,43
+90,Murray Gell-Mann,1969,Physics,1955,14
+392,Alfred D. Hershey,1969,Physiology or Medicine,1950,19
+391,Max Delbrück,1969,Physiology or Medicine,1940,29
+393,Salvador E. Luria,1969,Physiology or Medicine,1943,26
+239,Luis Leloir,1970,Chemistry,1947,23
+679,Paul A. Samuelson,1970,Economic Sciences,1940,30
+91,Hannes Alfvén,1970,Physics,1940,30
+92,Louis Néel,1970,Physics,1932,38
+396,Julius Axelrod,1970,Physiology or Medicine,1955,15
+394,Sir Bernard Katz,1970,Physiology or Medicine,1950,20
+395,Ulf von Euler,1970,Physiology or Medicine,1946,24
+240,Gerhard Herzberg,1971,Chemistry,1948,23
+680,Simon Kuznets,1971,Economic Sciences,1927,44
+93,Dennis Gabor,1971,Physics,1947,24
+397,"Earl W. Sutherland, Jr.",1971,Physiology or Medicine,1953,18
+241,Christian Anfinsen,1972,Chemistry,1950,22
+242,Stanford Moore,1972,Chemistry,1945,27
+243,William H. Stein,1972,Chemistry,1945,27
+681,John R. Hicks,1972,Economic Sciences,1935,37
+682,Kenneth J. Arrow,1972,Economic Sciences,1949,23
+66,John Bardeen,1972,Physics,1956,16
+95,Leon N. Cooper,1972,Physics,1955,17
+96,Robert Schrieffer,1972,Physics,1956,16
+398,Gerald M. Edelman,1972,Physiology or Medicine,1959,13
+399,Rodney R. Porter,1972,Physiology or Medicine,1949,23
+244,Ernst Otto Fischer,1973,Chemistry,1951,22
+245,Geoffrey Wilkinson,1973,Chemistry,1951,22
+683,Wassily Leontief,1973,Economic Sciences,1931,42
+99,Brian D. Josephson,1973,Physics,1962,11
+98,Ivar Giaever,1973,Physics,1958,15
+97,Leo Esaki,1973,Physics,1957,16
+400,Karl von Frisch,1973,Physiology or Medicine,1919,54
+401,Konrad Lorenz,1973,Physiology or Medicine,1931,42
+402,Nikolaas Tinbergen,1973,Physiology or Medicine,1932,41
+246,Paul J. Flory,1974,Chemistry,1948,26
+685,Friedrich von Hayek,1974,Economic Sciences,1931,43
+684,Gunnar Myrdal,1974,Economic Sciences,1927,47
+101,Antony Hewish,1974,Physics,1965,9
+100,Martin Ryle,1974,Physics,1946,28
+403,Albert Claude,1974,Physiology or Medicine,1929,45
+404,Christian de Duve,1974,Physiology or Medicine,1947,27
+405,George E. Palade,1974,Physiology or Medicine,1946,28
+247,John Cornforth,1975,Chemistry,1962,13
+248,Vladimir Prelog,1975,Chemistry,1941,34
+686,Leonid Vitaliyevich Kantorovich,1975,Economic Sciences,1938,37
+687,Tjalling C. Koopmans,1975,Economic Sciences,1944,31
+102,Aage N. Bohr,1975,Physics,1950,25
+103,Ben R. Mottelson,1975,Physics,1950,25
+104,James Rainwater,1975,Physics,1949,26
+406,David Baltimore,1975,Physiology or Medicine,1970,5
+408,Howard M. Temin,1975,Physiology or Medicine,1960,15
+407,Renato Dulbecco,1975,Physiology or Medicine,1962,13
+249,William Lipscomb,1976,Chemistry,1946,30
+688,Milton Friedman,1976,Economic Sciences,1946,30
+105,Burton Richter,1976,Physics,1974,2
+106,Samuel C.C. Ting,1976,Physics,1974,2
+409,Baruch S. Blumberg,1976,Physiology or Medicine,1964,12
+410,D. Carleton Gajdusek,1976,Physiology or Medicine,1957,19
+250,Ilya Prigogine,1977,Chemistry,1945,32
+689,Bertil Ohlin,1977,Economic Sciences,1925,52
+690,James E. Meade,1977,Economic Sciences,1947,30
+109,John H. Van Vleck,1977,Physics,1928,49
+107,Philip W. Anderson,1977,Physics,1949,28
+108,Sir Nevill F. Mott,1977,Physics,1933,44
+412,Andrew V. Schally,1977,Physiology or Medicine,1962,15
+411,Roger Guillemin,1977,Physiology or Medicine,1953,24
+413,Rosalyn Yalow,1977,Physiology or Medicine,1950,27
+251,Peter Mitchell,1978,Chemistry,1955,23
+691,Herbert Simon,1978,Economic Sciences,1949,29
+111,Arno Penzias,1978,Physics,1964,14
+110,Pyotr Kapitsa,1978,Physics,1937,41
+112,Robert Woodrow Wilson,1978,Physics,1964,14
+415,Daniel Nathans,1978,Physiology or Medicine,1969,9
+416,Hamilton O. Smith,1978,Physiology or Medicine,1968,10
+414,Werner Arber,1978,Physiology or Medicine,1958,20
+253,Georg Wittig,1979,Chemistry,1953,26
+252,Herbert C. Brown,1979,Chemistry,1947,32
+693,Sir Arthur Lewis,1979,Economic Sciences,1948,31
+692,Theodore W. Schultz,1979,Economic Sciences,1943,36
+114,Abdus Salam,1979,Physics,1964,15
+113,Sheldon Glashow,1979,Physics,1960,19
+115,Steven Weinberg,1979,Physics,1967,12
+417,Allan M. Cormack,1979,Physiology or Medicine,1957,22
+418,Godfrey N. Hounsfield,1979,Physiology or Medicine,1967,12
+222,Frederick Sanger,1980,Chemistry,1975,5
+254,Paul Berg,1980,Chemistry,1971,9
+255,Walter Gilbert,1980,Chemistry,1975,5
+694,Lawrence R. Klein,1980,Economic Sciences,1958,22
+116,James Cronin,1980,Physics,1963,17
+117,Val Fitch,1980,Physics,1963,17
+419,Baruj Benacerraf,1980,Physiology or Medicine,1960,20
+421,George D. Snell,1980,Physiology or Medicine,1935,45
+420,Jean Dausset,1980,Physiology or Medicine,1952,28
+257,Kenichi Fukui,1981,Chemistry,1952,29
+258,Roald Hoffmann,1981,Chemistry,1964,17
+695,James Tobin,1981,Economic Sciences,1950,31
+119,Arthur L. Schawlow,1981,Physics,1961,20
+120,Kai M. Siegbahn,1981,Physics,1954,27
+118,Nicolaas Bloembergen,1981,Physics,1961,20
+423,David H. Hubel,1981,Physiology or Medicine,1959,22
+422,Roger W. Sperry,1981,Physiology or Medicine,1960,21
+424,Torsten N. Wiesel,1981,Physiology or Medicine,1959,22
+259,Aaron Klug,1982,Chemistry,1962,20
+696,George J. Stigler,1982,Economic Sciences,1958,24
+121,Kenneth G. Wilson,1982,Physics,1963,19
+426,Bengt I. Samuelsson,1982,Physiology or Medicine,1958,24
+427,John R. Vane,1982,Physiology or Medicine,1966,16
+425,Sune K. Bergström,1982,Physiology or Medicine,1957,25
+260,Henry Taube,1983,Chemistry,1946,37
+697,Gerard Debreu,1983,Economic Sciences,1950,33
+122,Subrahmanyan Chandrasekhar,1983,Physics,1930,53
+123,William A. Fowler,1983,Physics,1946,37
+428,Barbara McClintock,1983,Physiology or Medicine,1944,39
+261,Bruce Merrifield,1984,Chemistry,1959,25
+698,Richard Stone,1984,Economic Sciences,1945,39
+124,Carlo Rubbia,1984,Physics,1976,8
+125,Simon van der Meer,1984,Physics,1968,16
+431,César Milstein,1984,Physiology or Medicine,1975,9
+430,Georges J.F. Köhler,1984,Physiology or Medicine,1974,10
+429,Niels K. Jerne,1984,Physiology or Medicine,1969,15
+262,Herbert A. Hauptman,1985,Chemistry,1947,38
+263,Jerome Karle,1985,Chemistry,1947,38
+699,Franco Modigliani,1985,Economic Sciences,1952,33
+126,Klaus von Klitzing,1985,Physics,1980,5
+433,Joseph L. Goldstein,1985,Physiology or Medicine,1972,13
+432,Michael S. Brown,1985,Physiology or Medicine,1972,13
+264,Dudley R. Herschbach,1986,Chemistry,1963,23
+266,John C. Polanyi,1986,Chemistry,1956,30
+265,Yuan T. Lee,1986,Chemistry,1967,19
+700,James M. Buchanan Jr.,1986,Economic Sciences,1956,30
+127,Ernst Ruska,1986,Physics,1931,55
+128,Gerd Binnig,1986,Physics,1981,5
+129,Heinrich Rohrer,1986,Physics,1978,8
+435,Rita Levi-Montalcini,1986,Physiology or Medicine,1947,39
+434,Stanley Cohen,1986,Physiology or Medicine,1959,27
+269,Charles J. Pedersen,1987,Chemistry,1962,25
+267,Donald J. Cram,1987,Chemistry,1970,17
+268,Jean-Marie Lehn,1987,Chemistry,1968,19
+701,Robert M. Solow,1987,Economic Sciences,1956,31
+130,J. Georg Bednorz,1987,Physics,1983,4
+131,K. Alex Müller,1987,Physics,1983,4
+436,Susumu Tonegawa,1987,Physiology or Medicine,1971,16
+272,Hartmut Michel,1988,Chemistry,1979,9
+270,Johann Deisenhofer,1988,Chemistry,1982,6
+271,Robert Huber,1988,Chemistry,1982,6
+702,Maurice Allais,1988,Economic Sciences,1943,45
+134,Jack Steinberger,1988,Physics,1962,26
+132,Leon M. Lederman,1988,Physics,1962,26
+133,Melvin Schwartz,1988,Physics,1962,26
+439,George H. Hitchings,1988,Physiology or Medicine,1942,46
+438,Gertrude B. Elion,1988,Physiology or Medicine,1944,44
+437,Sir James W. Black,1988,Physiology or Medicine,1958,30
+273,Sidney Altman,1989,Chemistry,1971,18
+274,Thomas R. Cech,1989,Chemistry,1978,11
+703,Trygve Haavelmo,1989,Economic Sciences,1939,50
+136,Hans G. Dehmelt,1989,Physics,1955,34
+135,Norman F. Ramsey,1989,Physics,1949,40
+137,Wolfgang Paul,1989,Physics,1953,36
+441,Harold E. Varmus,1989,Physiology or Medicine,1970,19
+440,J. Michael Bishop,1989,Physiology or Medicine,1968,21
+275,Elias James Corey,1990,Chemistry,1959,31
+704,Harry M. Markowitz,1990,Economic Sciences,1950,40
+705,Merton H. Miller,1990,Economic Sciences,1953,37
+706,William F. Sharpe,1990,Economic Sciences,1961,29
+139,Henry W. Kendall,1990,Physics,1967,23
+138,Jerome I. Friedman,1990,Physics,1967,23
+140,Richard E. Taylor,1990,Physics,1967,23
+443,E. Donnall Thomas,1990,Physiology or Medicine,1963,27
+442,Joseph E. Murray,1990,Physiology or Medicine,1954,36
+276,Richard R. Ernst,1991,Chemistry,1968,23
+707,Ronald H. Coase,1991,Economic Sciences,1958,33
+141,Pierre-Gilles de Gennes,1991,Physics,1961,30
+445,Bert Sakmann,1991,Physiology or Medicine,1976,15
+444,Erwin Neher,1991,Physiology or Medicine,1976,15
+277,Rudolph A. Marcus,1992,Chemistry,1956,36
+708,Gary Becker,1992,Economic Sciences,1955,37
+142,Georges Charpak,1992,Physics,1959,33
+446,Edmond H. Fischer,1992,Physiology or Medicine,1955,37
+447,Edwin G. Krebs,1992,Physiology or Medicine,1955,37
+278,Kary B. Mullis,1993,Chemistry,1983,10
+279,Michael Smith,1993,Chemistry,1975,18
+710,Douglass C. North,1993,Economic Sciences,1960,33
+709,Robert W. Fogel,1993,Economic Sciences,1964,29
+144,Joseph H. Taylor Jr.,1993,Physics,1974,19
+143,Russell A. Hulse,1993,Physics,1974,19
+449,Phillip A. Sharp,1993,Physiology or Medicine,1977,16
+448,Richard J. Roberts,1993,Physiology or Medicine,1977,16
+280,George A. Olah,1994,Chemistry,1957,37
+711,John C. Harsanyi,1994,Economic Sciences,1965,29
+712,John F. Nash Jr.,1994,Economic Sciences,1949,45
+713,Reinhard Selten,1994,Economic Sciences,1965,29
+145,Bertram N. Brockhouse,1994,Physics,1950,44
+146,Clifford G. Shull,1994,Physics,1946,48
+450,Alfred G. Gilman,1994,Physiology or Medicine,1977,17
+451,Martin Rodbell,1994,Physiology or Medicine,1969,25
+283,F. Sherwood Rowland,1995,Chemistry,1973,22
+282,Mario J. Molina,1995,Chemistry,1973,22
+281,Paul J. Crutzen,1995,Chemistry,1969,26
+714,Robert E. Lucas Jr.,1995,Economic Sciences,1969,26
+148,Frederick Reines,1995,Physics,1951,44
+147,Martin L. Perl,1995,Physics,1974,21
+453,Christiane Nüsslein-Volhard,1995,Physiology or Medicine,1978,17
+452,Edward B. Lewis,1995,Physiology or Medicine,1946,49
+454,Eric F. Wieschaus,1995,Physiology or Medicine,1978,17
+286,Richard E. Smalley,1996,Chemistry,1985,11
+284,Robert F. Curl Jr.,1996,Chemistry,1985,11
+285,Sir Harold Kroto,1996,Chemistry,1985,11
+715,James A. Mirrlees,1996,Economic Sciences,1968,28
+716,William Vickrey,1996,Economic Sciences,1961,35
+149,David M. Lee,1996,Physics,1971,25
+150,Douglas D. Osheroff,1996,Physics,1971,25
+151,Robert C. Richardson,1996,Physics,1971,25
+455,Peter C. Doherty,1996,Physiology or Medicine,1973,23
+456,Rolf M. Zinkernagel,1996,Physiology or Medicine,1973,23
+289,Jens C. Skou,1997,Chemistry,1954,43
+288,John E. Walker,1997,Chemistry,1978,19
+287,Paul D. Boyer,1997,Chemistry,1973,24
+718,Myron Scholes,1997,Economic Sciences,1968,29
+717,Robert C. Merton,1997,Economic Sciences,1969,28
+153,Claude Cohen-Tannoudji,1997,Physics,1985,12
+152,Steven Chu,1997,Physics,1983,14
+154,William D. Phillips,1997,Physics,1978,19
+457,Stanley B. Prusiner,1997,Physiology or Medicine,1972,25
+291,John Pople,1998,Chemistry,1964,34
+290,Walter Kohn,1998,Chemistry,1964,34
+719,Amartya Sen,1998,Economic Sciences,1963,35
+157,Daniel C. Tsui,1998,Physics,1982,16
+156,Horst L. Störmer,1998,Physics,1982,16
+155,Robert B. Laughlin,1998,Physics,1983,15
+460,Ferid Murad,1998,Physiology or Medicine,1975,23
+459,Louis J. Ignarro,1998,Physiology or Medicine,1979,19
+458,Robert F. Furchgott,1998,Physiology or Medicine,1978,20
+292,Ahmed Zewail,1999,Chemistry,1976,23
+720,Robert Mundell,1999,Economic Sciences,1961,38
+158,Gerardus 't Hooft,1999,Physics,1971,28
+159,Martinus J.G. Veltman,1999,Physics,1966,33
+461,Günter Blobel,1999,Physiology or Medicine,1971,28
+729,Alan Heeger,2000,Chemistry,1976,24
+730,Alan MacDiarmid,2000,Chemistry,1976,24
+731,Hideki Shirakawa,2000,Chemistry,1976,24
+733,Daniel L. McFadden,2000,Economic Sciences,1968,32
+732,James J. Heckman,2000,Economic Sciences,1974,26
+727,Herbert Kroemer,2000,Physics,1963,37
+728,Jack Kilby,2000,Physics,1958,42
+726,Zhores Alferov,2000,Physics,1963,37
+722,Arvid Carlsson,2000,Physiology or Medicine,1957,43
+724,Eric Kandel,2000,Physiology or Medicine,1974,26
+723,Paul Greengard,2000,Physiology or Medicine,1968,32
+743,K. Barry Sharpless,2001,Chemistry,1980,21
+742,Ryoji Noyori,2001,Chemistry,1980,21
+741,William Knowles,2001,Chemistry,1968,33
+745,A. Michael Spence,2001,Economic Sciences,1972,29
+744,George A. Akerlof,2001,Economic Sciences,1966,35
+746,Joseph E. Stiglitz,2001,Economic Sciences,1974,27
+740,Carl Wieman,2001,Physics,1990,11
+738,Eric Cornell,2001,Physics,1990,11
+739,Wolfgang Ketterle,2001,Physics,1995,6
+735,Leland Hartwell,2001,Physiology or Medicine,1968,33
+737,Sir Paul Nurse,2001,Physiology or Medicine,1975,26
+736,Tim Hunt,2001,Physiology or Medicine,1982,19
+756,John B. Fenn,2002,Chemistry,1984,18
+757,Koichi Tanaka,2002,Chemistry,1985,17
+758,Kurt Wüthrich,2002,Chemistry,1970,32
+759,Daniel Kahneman,2002,Economic Sciences,1969,33
+760,Vernon L. Smith,2002,Economic Sciences,1956,46
+754,Masatoshi Koshiba,2002,Physics,1983,19
+753,Raymond Davis Jr.,2002,Physics,1965,37
+755,Riccardo Giacconi,2002,Physics,1959,43
+751,H. Robert Horvitz,2002,Physiology or Medicine,1978,24
+752,John E. Sulston,2002,Physiology or Medicine,1969,33
+750,Sydney Brenner,2002,Physiology or Medicine,1963,39
+769,Peter Agre,2003,Chemistry,1988,15
+770,Roderick MacKinnon,2003,Chemistry,1996,7
+772,Clive W.J. Granger,2003,Economic Sciences,1981,22
+771,Robert F. Engle III,2003,Economic Sciences,1979,24
+766,Alexei Abrikosov,2003,Physics,1952,51
+768,Anthony J. Leggett,2003,Physics,1972,31
+767,Vitaly L. Ginzburg,2003,Physics,1950,53
+764,Paul C. Lauterbur,2003,Physiology or Medicine,1971,32
+765,Sir Peter Mansfield,2003,Physiology or Medicine,1972,31
+779,Aaron Ciechanover,2004,Chemistry,1977,27
+780,Avram Hershko,2004,Chemistry,1977,27
+781,Irwin Rose,2004,Chemistry,1978,26
+787,Edward C. Prescott,2004,Economic Sciences,1974,30
+786,Finn E. Kydland,2004,Economic Sciences,1973,31
+776,David J. Gross,2004,Physics,1973,31
+778,Frank Wilczek,2004,Physics,1973,31
+777,H. David Politzer,2004,Physics,1973,31
+775,Linda B. Buck,2004,Physiology or Medicine,1988,16
+774,Richard Axel,2004,Physiology or Medicine,1988,16
+796,Richard R. Schrock,2005,Chemistry,1980,25
+795,Robert H. Grubbs,2005,Chemistry,1978,27
+794,Yves Chauvin,2005,Chemistry,1960,45
+799,Robert J. Aumann,2005,Economic Sciences,1956,49
+800,Thomas C. Schelling,2005,Economic Sciences,1958,47
+792,John L. Hall,2005,Physics,1964,41
+791,Roy J. Glauber,2005,Physics,1963,42
+793,Theodor W. Hänsch,2005,Physics,1986,19
+789,Barry J. Marshall,2005,Physiology or Medicine,1981,24
+790,J. Robin Warren,2005,Physiology or Medicine,1979,26
+806,Roger D. Kornberg,2006,Chemistry,1978,28
+807,Edmund S. Phelps,2006,Economic Sciences,1966,40
+805,George F. Smoot,2006,Physics,1974,32
+804,John C. Mather,2006,Physics,1976,30
+802,Andrew Z. Fire,2006,Physiology or Medicine,1986,20
+803,Craig C. Mello,2006,Physiology or Medicine,1994,12
+816,Gerhard Ertl,2007,Chemistry,1973,34
+821,Eric S. Maskin,2007,Economic Sciences,1977,30
+820,Leonid Hurwicz,2007,Economic Sciences,1951,56
+822,Roger B. Myerson,2007,Economic Sciences,1976,31
+814,Albert Fert,2007,Physics,1988,19
+815,Peter Grünberg,2007,Physics,1986,21
+811,Mario R. Capecchi,2007,Physiology or Medicine,1980,27
+813,Oliver Smithies,2007,Physiology or Medicine,1980,27
+812,Sir Martin J. Evans,2007,Physiology or Medicine,1981,26
+830,Martin Chalfie,2008,Chemistry,1992,16
+829,Osamu Shimomura,2008,Chemistry,1961,47
+831,Roger Y. Tsien,2008,Chemistry,1994,14
+834,Paul Krugman,2008,Economic Sciences,1977,31
+827,Makoto Kobayashi,2008,Physics,1972,36
+828,Toshihide Maskawa,2008,Physics,1972,36
+826,Yoichiro Nambu,2008,Physics,1959,49
+824,Françoise Barré-Sinoussi,2008,Physiology or Medicine,1983,25
+823,Harald zur Hausen,2008,Physiology or Medicine,1977,31
+825,Luc Montagnier,2008,Physiology or Medicine,1983,25
+843,Ada E. Yonath,2009,Chemistry,1980,29
+842,Thomas A. Steitz,2009,Chemistry,1995,14
+841,Venkatraman Ramakrishnan,2009,Chemistry,1999,10
+846,Elinor Ostrom,2009,Economic Sciences,1965,44
+847,Oliver E. Williamson,2009,Economic Sciences,1965,44
+838,Charles K. Kao,2009,Physics,1960,49
+840,George E. Smith,2009,Physics,1969,40
+839,Willard S. Boyle,2009,Physics,1969,40
+836,Carol W. Greider,2009,Physiology or Medicine,1984,25
+835,Elizabeth H. Blackburn,2009,Physiology or Medicine,1978,31
+837,Jack W. Szostak,2009,Physiology or Medicine,1980,29
+853,Akira Suzuki,2010,Chemistry,1979,31
+852,Ei-ichi Negishi,2010,Chemistry,1976,34
+851,Richard F. Heck,2010,Chemistry,1966,44
+858,Christopher A. Pissarides,2010,Economic Sciences,1976,34
+857,Dale T. Mortensen,2010,Economic Sciences,1970,40
+856,Peter A. Diamond,2010,Economic Sciences,1971,39
+849,Andre Geim,2010,Physics,2004,6
+850,Konstantin Novoselov,2010,Physics,2004,6
+848,Robert G. Edwards,2010,Physiology or Medicine,1968,42
+867,Dan Shechtman,2011,Chemistry,1982,29
+873,Christopher A. Sims,2011,Economic Sciences,1970,41
+872,Thomas J. Sargent,2011,Economic Sciences,1971,40
+866,Adam G. Riess,2011,Physics,1996,15
+865,Brian P. Schmidt,2011,Physics,1995,16
+864,Saul Perlmutter,2011,Physics,1988,23
+861,Bruce A. Beutler,2011,Physiology or Medicine,1993,18
+862,Jules A. Hoffmann,2011,Physiology or Medicine,1993,18
+863,Ralph M. Steinman,2011,Physiology or Medicine,1973,38
+879,Brian Kobilka,2012,Chemistry,2007,5
+878,Robert J. Lefkowitz,2012,Chemistry,1973,39
+882,Alvin E. Roth,2012,Economic Sciences,1998,14
+883,Lloyd S. Shapley,2012,Economic Sciences,1962,50
+877,David J. Wineland,2012,Physics,1975,37
+876,Serge Haroche,2012,Physics,1984,28
+875,Shinya Yamanaka,2012,Physiology or Medicine,2004,8
+874,Sir John B. Gurdon,2012,Physiology or Medicine,1958,54
+891,Arieh Warshel,2013,Chemistry,1974,39
+889,Martin Karplus,2013,Chemistry,1970,43
+890,Michael Levitt,2013,Chemistry,1972,41
+894,Eugene F. Fama,2013,Economic Sciences,1965,48
+895,Lars Peter Hansen,2013,Economic Sciences,1978,35
+896,Robert J. Shiller,2013,Economic Sciences,1982,31
+887,François Englert,2013,Physics,1964,49
+888,Peter Higgs,2013,Physics,1964,49
+884,James E. Rothman,2013,Physiology or Medicine,1978,35
+885,Randy W. Schekman,2013,Physiology or Medicine,1976,37
+886,Thomas C. Südhof,2013,Physiology or Medicine,1986,27
+909,Eric Betzig,2014,Chemistry,2005,9
+910,Stefan W. Hell,2014,Chemistry,1997,17
+911,William E. Moerner,2014,Chemistry,1989,25
+915,Jean Tirole,2014,Economic Sciences,1991,23
+907,Hiroshi Amano,2014,Physics,1985,29
+906,Isamu Akasaki,2014,Physics,1981,33
+908,Shuji Nakamura,2014,Physics,1989,25
+905,Edvard I. Moser,2014,Physiology or Medicine,2004,10
+903,John O'Keefe,2014,Physiology or Medicine,1971,43
+904,May-Britt Moser,2014,Physiology or Medicine,2004,10
+923,Aziz Sancar,2015,Chemistry,1982,33
+922,Paul Modrich,2015,Chemistry,1976,39
+921,Tomas Lindahl,2015,Chemistry,1972,43
+926,Angus Deaton,2015,Economic Sciences,1983,32
+920,Arthur B. McDonald,2015,Physics,1989,26
+919,Takaaki Kajita,2015,Physics,1988,27
+917,Satoshi Ōmura,2015,Physiology or Medicine,1973,42
+918,Tu Youyou,2015,Physiology or Medicine,1969,46
+916,William C. Campbell,2015,Physiology or Medicine,1975,40
+933,Bernard L. Feringa,2016,Chemistry,1999,17
+931,Jean-Pierre Sauvage,2016,Chemistry,1983,33
+932,Sir J. Fraser Stoddart,2016,Chemistry,1990,26
+936,Bengt Holmström,2016,Economic Sciences,1983,33
+935,Oliver Hart,2016,Economic Sciences,1985,31
+928,David J. Thouless,2016,Physics,1972,44
+929,F. Duncan M. Haldane,2016,Physics,1981,35
+930,J. Michael Kosterlitz,2016,Physics,1972,44
+927,Yoshinori Ohsumi,2016,Physiology or Medicine,1988,28
+944,Jacques Dubochet,2017,Chemistry,1978,39
+945,Joachim Frank,2017,Chemistry,1975,42
+946,Richard Henderson,2017,Chemistry,1975,42
+949,Richard H. Thaler,2017,Economic Sciences,1978,39
+942,Barry C. Barish,2017,Physics,1994,23
+943,Kip S. Thorne,2017,Physics,1984,33
+941,Rainer Weiss,2017,Physics,1972,45
+938,Jeffrey C. Hall,2017,Physiology or Medicine,1984,33
+939,Michael Rosbash,2017,Physiology or Medicine,1984,33
+940,Michael W. Young,2017,Physiology or Medicine,1984,33
+963,Frances H. Arnold,2018,Chemistry,1993,25
+964,George P. Smith,2018,Chemistry,1985,33
+965,Sir Gregory P. Winter,2018,Chemistry,1986,32
+969,Paul M. Romer,2018,Economic Sciences,1982,36
+968,William D. Nordhaus,2018,Economic Sciences,1974,44
+960,Arthur Ashkin,2018,Physics,1970,48
+962,Donna Strickland,2018,Physics,1985,33
+961,Gérard Mourou,2018,Physics,1985,33
+958,James P. Allison,2018,Physiology or Medicine,1994,24
+959,Tasuku Honjo,2018,Physiology or Medicine,1992,26
+978,Akira Yoshino,2019,Chemistry,1981,38
+976,John B. Goodenough,2019,Chemistry,1976,43
+977,M. Stanley Whittingham,2019,Chemistry,1972,47
+982,Abhijit Banerjee,2019,Economic Sciences,1996,23
+983,Esther Duflo,2019,Economic Sciences,1999,20
+984,Michael Kremer,2019,Economic Sciences,1996,23
+975,Didier Queloz,2019,Physics,1994,25
+973,James Peebles,2019,Physics,1964,55
+974,Michel Mayor,2019,Physics,1994,25
+972,Gregg L. Semenza,2019,Physiology or Medicine,1990,29
+971,Sir Peter J. Ratcliffe,2019,Physiology or Medicine,1990,29
+970,William G. Kaelin Jr,2019,Physiology or Medicine,1992,27
+991,Emmanuelle Charpentier,2020,Chemistry,2009,11
+992,Jennifer A. Doudna,2020,Chemistry,2011,9
+995,Paul R. Milgrom,2020,Economic Sciences,1987,33
+996,Robert B. Wilson,2020,Economic Sciences,1964,56
+990,Andrea Ghez,2020,Physics,1995,25
+989,Reinhard Genzel,2020,Physics,1992,28
+988,Roger Penrose,2020,Physics,1964,56
+987,Charles M. Rice,2020,Physiology or Medicine,1986,34
+985,Harvey J. Alter,2020,Physiology or Medicine,1974,46
+986,Michael Houghton,2020,Physiology or Medicine,1982,38
+1002,Benjamin List,2021,Chemistry,1999,22
+1003,David W.C. MacMillan,2021,Chemistry,1998,23
+1007,David Card,2021,Economic Sciences,1983,38
+1009,Guido W. Imbens,2021,Economic Sciences,1990,31
+1008,Joshua D. Angrist,2021,Economic Sciences,1989,32
+1001,Giorgio Parisi,2021,Physics,1979,42
+1000,Klaus Hasselmann,2021,Physics,1975,46
+999,Syukuro Manabe,2021,Physics,1963,58
+998,Ardem Patapoutian,2021,Physiology or Medicine,2002,19
+997,David Julius,2021,Physiology or Medicine,1997,24
+1015,Carolyn Bertozzi,2022,Chemistry,1996,26
+743,K. Barry Sharpless,2022,Chemistry,1999,23
+1016,Morten Meldal,2022,Chemistry,2001,21
+1021,Ben Bernanke,2022,Economic Sciences,1979,43
+1022,Douglas Diamond,2022,Economic Sciences,1979,43
+1023,Philip Dybvig,2022,Economic Sciences,1981,41
+1012,Alain Aspect,2022,Physics,1980,42
+1014,Anton Zeilinger,2022,Physics,1990,32
+1013,John Clauser,2022,Physics,1969,53
+1011,Svante Pääbo,2022,Physiology or Medicine,1997,25
+1031,Aleksey Yekimov,2023,Chemistry,1979,44
+1030,Louis Brus,2023,Chemistry,1979,44
+1029,Moungi Bawendi,2023,Chemistry,1990,33
+1034,Claudia Goldin,2023,Economic Sciences,1990,33
+1028,Anne L’Huillier,2023,Physics,1987,36
+1027,Ferenc Krausz,2023,Physics,1998,25
+1026,Pierre Agostini,2023,Physics,1979,44
+1025,Drew Weissman,2023,Physiology or Medicine,1997,26
+1024,Katalin Karikó,2023,Physiology or Medicine,1997,26
+1039,David Baker,2024,Chemistry,1993,31
+1040,Demis Hassabis,2024,Chemistry,2016,8
+1041,John Jumper,2024,Chemistry,2017,7
+1044,Daron Acemoglu,2024,Economic Sciences,1993,31
+1046,James A. Robinson,2024,Economic Sciences,1997,27
+1045,Simon Johnson,2024,Economic Sciences,1997,27
+1038,Geoffrey Hinton,2024,Physics,1982,42
+1037,John J. Hopfield,2024,Physics,1982,42
+1036,Gary Ruvkun,2024,Physiology or Medicine,1985,39
+1035,Victor Ambros,2024,Physiology or Medicine,1985,39
+1055,Omar M. Yaghi,2025,Chemistry,1995,30
+1054,Richard Robson,2025,Chemistry,1989,36
+1053,Susumu Kitagawa,2025,Chemistry,1992,33
+1058,Joel Mokyr,2025,Economic Sciences,1974,51
+1060,Peter Howitt,2025,Economic Sciences,1987,38
+1059,Philippe Aghion,2025,Economic Sciences,1987,38
+1050,John Clarke,2025,Physics,1984,41
+1052,John M. Martinis,2025,Physics,1984,41
+1051,Michel H. Devoret,2025,Physics,1984,41
+1048,Fred Ramsdell,2025,Physiology or Medicine,1994,31
+1047,Mary E. Brunkow,2025,Physiology or Medicine,1994,31
+1049,Shimon Sakaguchi,2025,Physiology or Medicine,1995,30
+1065,Henri B. Kagan,2026,Chemistry,1986,40
+1066,Kenso Soai,2026,Chemistry,1995,31
+1070,Michael Woodford,2026,Economic Sciences,1995,31
+1069,Robert E. Hall,2026,Economic Sciences,1978,48
+1064,Francis Halzen,2026,Physics,1988,38
+1063,Georg Nagel,2026,Physiology or Medicine,2002,24
+1061,Karl Deisseroth,2026,Physiology or Medicine,2004,22
+1062,Peter Hegemann,2026,Physiology or Medicine,2002,24

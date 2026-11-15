@@ -1,0 +1,767 @@
+stage,inst,country,prizes,people
+first_degree,University of Cambridge,United Kingdom,22.0,39
+first_degree,Harvard University,USA,14.58,31
+first_degree,Columbia University,USA,9.25,18
+first_degree,"University of California, Berkeley",USA,8.75,16
+first_degree,Massachusetts Institute of Technology,USA,8.67,17
+first_degree,University of Chicago,USA,8.0,14
+first_degree,University of Oxford,United Kingdom,6.92,14
+first_degree,University of Paris,France,6.92,12
+first_degree,University of Vienna,Austria,6.5,10
+first_degree,Uppsala University,Sweden,6.0,7
+first_degree,ETH Zurich,Switzerland,5.92,9
+first_degree,Yale University,USA,5.83,12
+first_degree,Kyoto University,Japan,4.92,10
+first_degree,University of Copenhagen,Denmark,4.83,6
+first_degree,University of Manchester,United Kingdom,4.83,8
+first_degree,City College of New York,USA,4.42,10
+first_degree,Saint Petersburg State University,Russia,4.25,6
+first_degree,Cornell University,USA,4.17,6
+first_degree,University of Göttingen,Germany,4.08,6
+first_degree,California Institute of Technology,USA,4.08,11
+first_degree,University of Munich,Germany,4.0,4
+first_degree,École Normale Supérieure,France,3.67,6
+first_degree,Ludwig Maximilian University of Munich,Germany,3.67,6
+first_degree,Technical University of Munich,Germany,3.5,7
+first_degree,"University of California, Los Angeles",USA,3.5,7
+first_degree,University of Strasbourg,France,3.42,6
+first_degree,McGill University,Canada,3.33,8
+first_degree,Leiden University,Netherlands,3.17,6
+first_degree,University of Tokyo,Japan,3.08,7
+first_degree,University of Freiburg,Germany,2.83,4
+first_degree,University of Berlin,Germany,2.83,5
+first_degree,University of Illinois,USA,2.83,5
+first_degree,Technical University of Berlin,Germany,2.75,5
+first_degree,Utrecht University,Netherlands,2.75,5
+first_degree,Swarthmore College,USA,2.67,6
+first_degree,University of Marburg,Germany,2.5,4
+first_degree,University of Oslo,Norway,2.5,5
+first_degree,University of Bern,Switzerland,2.5,3
+first_degree,University of Glasgow,United Kingdom,2.5,3
+first_degree,École normale supérieure,France,2.5,3
+first_degree,Amherst College,USA,2.5,5
+first_degree,Case Western Reserve University,USA,2.5,3
+first_degree,École Polytechnique,France,2.5,3
+first_degree,Hebrew University of Jerusalem,Israel,2.33,6
+first_degree,University of Michigan,USA,2.33,6
+first_degree,University of Washington,USA,2.17,4
+first_degree,Lund University,Sweden,2.17,4
+first_degree,Heidelberg University,Germany,2.08,4
+first_degree,University of Zurich,Switzerland,2.0,3
+first_degree,Sapienza University of Rome,Italy,2.0,3
+first_degree,Rutgers University,USA,2.0,2
+first_degree,University of Kentucky,USA,2.0,2
+first_degree,Karolinska Institutet,Sweden,1.92,4
+first_degree,Goethe University Frankfurt,Germany,1.92,4
+first_degree,Princeton University,USA,1.83,3
+first_degree,London School of Economics,United Kingdom,1.83,3
+first_degree,University of Helsinki,Finland,1.83,3
+first_degree,University of Buenos Aires,Argentina,1.83,3
+first_degree,University College London,United Kingdom,1.83,3
+first_degree,University of Wisconsin-Madison,USA,1.75,4
+first_degree,University of Geneva,Switzerland,1.75,3
+first_degree,University of Lyon,France,1.75,3
+first_degree,University of Pennsylvania,USA,1.75,3
+first_degree,Haverford College,USA,1.75,3
+first_degree,Oberlin College,USA,1.75,3
+first_degree,University of Birmingham,United Kingdom,1.67,3
+first_degree,Dartmouth College,USA,1.67,3
+first_degree,University of Tübingen,Germany,1.67,3
+first_degree,University of British Columbia,Canada,1.5,2
+first_degree,University of Pisa,Italy,1.5,2
+first_degree,Technical University of Darmstadt,Germany,1.5,2
+first_degree,University of Graz,Austria,1.5,2
+first_degree,University of Breslau,Poland,1.5,2
+first_degree,Ecole Normale Superieure,France,1.5,2
+first_degree,University of Liverpool,United Kingdom,1.5,2
+first_degree,University of Basel,Switzerland,1.5,2
+first_degree,University of Amsterdam,Netherlands,1.5,2
+first_degree,University of the Witwatersrand,South Africa,1.33,2
+first_degree,Technion - Israel Institute of Technology,Israel,1.33,2
+first_degree,University of Texas at Austin,USA,1.33,3
+first_degree,Humboldt University of Berlin,Germany,1.33,3
+first_degree,University of Calcutta,India,1.33,2
+first_degree,University of Groningen,Netherlands,1.33,2
+first_degree,University of Adelaide,Australia,1.33,3
+first_degree,University of Budapest,Hungary,1.33,2
+first_degree,University of Lausanne,Switzerland,1.25,2
+first_degree,University of Bonn,Germany,1.25,2
+first_degree,Norwegian Institute of Technology,Norway,1.25,2
+first_degree,University of Toronto,Canada,1.25,3
+first_degree,University of Turin,Italy,1.17,3
+first_degree,University of Rochester,USA,1.17,3
+first_degree,University of Melbourne,Australia,1.17,3
+first_degree,University of Edinburgh,United Kingdom,1.17,3
+first_degree,Carnegie Institute of Technology,USA,1.08,3
+first_degree,Alexandria University,Egypt,1.0,1
+first_degree,École des Mines de Paris,France,1.0,1
+first_degree,École supérieure de pharmacie de Paris,France,1.0,1
+first_degree,Université libre de Bruxelles,Belgium,1.0,1
+first_degree,University of Tartu,Estonia,1.0,1
+first_degree,Darmstadt University of Technology,Germany,1.0,1
+first_degree,Chalmers University of Technology,Sweden,1.0,1
+first_degree,University of Stuttgart,Germany,1.0,1
+first_degree,Delft Polytechnic School,Netherlands,1.0,1
+first_degree,University of Rostock,Germany,1.0,1
+first_degree,Kaiser Wilhelm Academy for Military Medical Education,Germany,1.0,1
+first_degree,Middle Tennessee State College,USA,1.0,1
+first_degree,Moscow Institute of Physics and Technology,Russia,1.0,2
+first_degree,University of Hamburg,Germany,1.0,3
+first_degree,University of Heidelberg,Germany,1.0,1
+first_degree,University of Kiel,Germany,1.0,1
+first_degree,Johns Hopkins University,USA,1.0,2
+first_degree,University of Montana,USA,1.0,1
+first_degree,University of Madras,India,1.0,1
+first_degree,University of Neuchâtel,Switzerland,1.0,1
+first_degree,Imperial College London,United Kingdom,1.0,2
+first_degree,University of South Dakota,USA,1.0,1
+first_degree,Ghent University,Belgium,1.0,1
+first_degree,University of Saskatchewan,Canada,1.0,1
+first_degree,Manchester University,USA,1.0,1
+first_degree,Michigan Technological University,USA,1.0,1
+first_degree,University of Canterbury,New Zealand,1.0,1
+first_degree,Oregon State University,USA,1.0,1
+first_degree,Union College,USA,1.0,2
+first_degree,RWTH Aachen University,Germany,1.0,1
+first_degree,Universite Libre de Bruxelles,Belgium,1.0,1
+first_degree,United States Naval Academy,USA,1.0,1
+first_degree,St Thomas's Hospital Medical School,United Kingdom,1.0,1
+first_degree,St Bartholomew's Hospital Medical College,United Kingdom,1.0,1
+first_degree,Semmelweis University,Hungary,1.0,1
+first_degree,Technical University of Budapest,Hungary,1.0,1
+first_degree,Washburn University,USA,1.0,1
+first_degree,Technical University of Braunschweig,Germany,1.0,1
+first_degree,TU Wien,Austria,1.0,1
+first_degree,Catholic University of Leuven,Belgium,1.0,1
+first_degree,Budapest University of Technology,Hungary,1.0,1
+first_degree,Brandeis University,USA,1.0,2
+first_degree,Bangor University,United Kingdom,1.0,1
+first_degree,Rice University,USA,0.92,3
+first_degree,Brown University,USA,0.83,2
+first_degree,Technical University of Denmark,Denmark,0.83,2
+first_degree,Stockholm University,Sweden,0.83,2
+first_degree,University of Sheffield,United Kingdom,0.83,2
+first_degree,King's College London,United Kingdom,0.83,2
+first_degree,Nagoya University,Japan,0.83,3
+first_degree,University of London,United Kingdom,0.83,2
+first_degree,Purdue University,USA,0.83,2
+first_degree,University of Tubingen,Germany,0.83,2
+first_degree,University of Minnesota,USA,0.83,2
+first_degree,Hunter College,USA,0.83,2
+first_degree,Pierre and Marie Curie University,France,0.83,2
+first_degree,Trinity College Dublin,Ireland,0.75,2
+first_degree,McMaster University,Canada,0.75,2
+first_degree,University of Gottingen,Germany,0.75,2
+first_degree,Lomonosov Moscow State University,Russia,0.67,2
+first_degree,University of Florida,USA,0.67,2
+first_degree,Stanford University,USA,0.67,2
+first_degree,Lafayette College,USA,0.67,2
+first_degree,Moscow State University,Russia,0.67,2
+first_degree,"University of California, San Diego",USA,0.58,2
+first_degree,École normale supérieure de Cachan,France,0.58,2
+first_degree,University of Nebraska,USA,0.58,2
+first_degree,Zhejiang University,China,0.5,1
+first_degree,Augsburg College,USA,0.5,1
+first_degree,Washington and Lee University,USA,0.5,1
+first_degree,"Queen Mary College, University of London",United Kingdom,0.5,1
+first_degree,Queen's University,Canada,0.5,1
+first_degree,Williams College,USA,0.5,1
+first_degree,South Dakota State College,USA,0.5,1
+first_degree,Brooklyn College,USA,0.5,1
+first_degree,Case Institute of Technology,USA,0.5,1
+first_degree,Vanderbilt University,USA,0.5,2
+first_degree,Ursinus College,USA,0.5,1
+first_degree,Acadia University,Canada,0.5,1
+first_degree,Université Libre de Bruxelles,Belgium,0.5,1
+first_degree,University of Wrocław,Poland,0.5,1
+first_degree,University of Zaragoza,Spain,0.5,1
+first_degree,College of Wooster,USA,0.5,1
+first_degree,University of Pavia,Italy,0.5,1
+first_degree,Gettysburg College,USA,0.5,1
+first_degree,Charles University,Czech Republic,0.5,2
+first_degree,Czech Technical University in Prague,Czech Republic,0.5,1
+first_degree,Dalhousie University,Canada,0.5,1
+first_degree,Complutense University of Madrid,Spain,0.5,1
+first_degree,University of Wisconsin,USA,0.5,1
+first_degree,University of Wroclaw,Poland,0.5,1
+first_degree,University of Western Australia,Australia,0.5,1
+first_degree,Free University of Berlin,Germany,0.5,1
+first_degree,University of Münster,Germany,0.5,1
+first_degree,Southern Methodist University,USA,0.5,1
+first_degree,Saitama University,Japan,0.5,1
+first_degree,University of Coimbra,Portugal,0.5,1
+first_degree,University of Düsseldorf,Germany,0.5,1
+first_degree,University of Milan,Italy,0.5,1
+first_degree,University of Manitoba,Canada,0.5,1
+first_degree,Karlsruhe Institute of Technology,Germany,0.5,1
+first_degree,University of Greenwich,United Kingdom,0.5,1
+first_degree,Peter the Great St. Petersburg Polytechnic University,Russia,0.5,1
+first_degree,Presidency College,India,0.5,1
+first_degree,Pomona College,USA,0.5,1
+first_degree,University of Cape Town,South Africa,0.5,1
+first_degree,Polytechnic Institute of Brooklyn,USA,0.5,1
+first_degree,University of Aberdeen,United Kingdom,0.5,1
+first_degree,Stevens Institute of Technology,USA,0.5,1
+first_degree,University of Kharkiv,Ukraine,0.5,1
+first_degree,National Southwestern Associated University,China,0.5,1
+first_degree,Kobe University,Japan,0.5,1
+first_degree,University of Sydney,Australia,0.5,1
+first_degree,Chimie ParisTech,France,0.5,1
+first_degree,Colorado College,USA,0.5,1
+first_degree,College of the Holy Cross,USA,0.5,1
+first_degree,University of Szeged,Hungary,0.5,1
+first_degree,Cooper Union,USA,0.5,1
+first_degree,Grinnell College,USA,0.5,1
+first_degree,Polytechnic University of Milan,Italy,0.5,1
+first_degree,Peking University,China,0.5,1
+first_degree,University of Bristol,United Kingdom,0.5,1
+first_degree,Pennsylvania State University,USA,0.5,1
+first_degree,Ohio State University,USA,0.5,1
+first_degree,Norwegian School of Economics,Norway,0.5,1
+first_degree,University of Minnesota Duluth,USA,0.5,1
+first_degree,University of Nottingham,United Kingdom,0.5,1
+first_degree,Delft University of Technology,Netherlands,0.5,1
+first_degree,University of Queensland,Australia,0.5,1
+first_degree,ESPCI Paris,France,0.5,1
+first_degree,Furman University,USA,0.5,1
+first_degree,Georgia Institute of Technology,USA,0.5,1
+first_degree,Faraday House Electrical Engineering College,United Kingdom,0.5,1
+first_degree,Augustana College,USA,0.33,1
+first_degree,Washington University in St. Louis,USA,0.33,1
+first_degree,Virginia Tech,USA,0.33,1
+first_degree,Victoria University of Wellington,New Zealand,0.33,1
+first_degree,Whitman College,USA,0.33,1
+first_degree,Willamette University,USA,0.33,1
+first_degree,Catholic University of Louvain,Belgium,0.33,1
+first_degree,Carol Davila University of Medicine and Pharmacy,Romania,0.33,1
+first_degree,DePauw University,USA,0.33,1
+first_degree,Antioch College,USA,0.33,1
+first_degree,University of York,United Kingdom,0.33,1
+first_degree,Rollins College,USA,0.33,1
+first_degree,Tokyo Institute of Technology,Japan,0.33,1
+first_degree,Utah State University,USA,0.33,1
+first_degree,Tufts University,USA,0.33,1
+first_degree,Télécom Paris,France,0.33,1
+first_degree,Voronezh State University,Russia,0.33,1
+first_degree,University of Konstanz,Germany,0.33,1
+first_degree,New York University,USA,0.33,1
+first_degree,National Taiwan University,Taiwan,0.33,1
+first_degree,Lawrence University,USA,0.33,1
+first_degree,National Autonomous University of Mexico,Mexico,0.33,1
+first_degree,University of North Carolina at Chapel Hill,USA,0.33,1
+first_degree,Leningrad State University,Russia,0.33,1
+first_degree,Michigan State University,USA,0.33,1
+first_degree,Nagasaki Medical College,Japan,0.33,1
+first_degree,"University of California, Davis",USA,0.33,1
+first_degree,"University of California, Riverside",USA,0.33,1
+first_degree,University of Essex,United Kingdom,0.33,1
+first_degree,Ohio Wesleyan University,USA,0.33,1
+first_degree,University of Alberta,Canada,0.33,1
+first_degree,"University at Albany, SUNY",USA,0.33,1
+first_degree,University of Delaware,USA,0.33,1
+first_degree,"University of California, Santa Barbara",USA,0.33,1
+first_degree,University of East Anglia,United Kingdom,0.33,1
+first_degree,Karolinska Institute,Sweden,0.33,1
+first_degree,University of Dayton,USA,0.33,1
+first_degree,University of Liege,Belgium,0.33,1
+first_degree,University of Leipzig,Germany,0.33,1
+first_degree,Maharaja Sayajirao University of Baroda,India,0.33,1
+first_degree,Aix-Marseille University,France,0.33,1
+first_degree,École Polytechnique Fédérale de Lausanne,Switzerland,0.33,1
+first_degree,École supérieure de chimie industrielle de Lyon,France,0.33,1
+first_degree,Eötvös Loránd University,Hungary,0.33,1
+first_degree,Duke University,USA,0.33,1
+first_degree,University of St Andrews,United Kingdom,0.33,1
+first_degree,University of Tokushima,Japan,0.33,1
+first_degree,University of Oregon,USA,0.33,1
+first_degree,Hamilton College,USA,0.33,1
+first_degree,Government College Lahore,Pakistan,0.33,1
+first_degree,Indiana University,USA,0.33,1
+first_degree,Hokkaido University,Japan,0.33,1
+first_degree,Istanbul University,Turkey,0.33,1
+first_degree,Juniata College,USA,0.33,1
+first_degree,University of Notre Dame,USA,0.33,1
+first_degree,University of Missouri,USA,0.33,1
+first_degree,University of Warsaw,Poland,0.33,1
+first_degree,University of the Punjab,Pakistan,0.33,1
+first_degree,Brigham Young University,USA,0.25,1
+first_degree,Berea College,USA,0.25,1
+first_degree,Tohoku University,Japan,0.25,1
+first_degree,University of Grenoble,France,0.25,1
+first_degree,University of Arizona,USA,0.25,1
+first_degree,National Research Nuclear University MEPhI,Russia,0.25,1
+first_degree,University of Maryland,USA,0.25,1
+first_degree,Leningrad Electrotechnical Institute,Russia,0.25,1
+first_degree,University of Jena,Germany,0.25,1
+first_degree,University of Leeds,United Kingdom,0.25,1
+first_degree,Erasmus University Rotterdam,Netherlands,0.25,1
+first_degree,Earlham College,USA,0.25,1
+first_degree,University of Poitiers,France,0.25,1
+first_degree,University of Yamanashi,Japan,0.25,1
+doctorate,Harvard University,USA,25.83,57
+doctorate,University of Cambridge,United Kingdom,24.5,45
+doctorate,Massachusetts Institute of Technology,USA,16.67,31
+doctorate,University of Paris,France,16.5,25
+doctorate,University of Chicago,USA,15.75,28
+doctorate,"University of California, Berkeley",USA,13.75,26
+doctorate,Columbia University,USA,13.67,28
+doctorate,University of Berlin,Germany,9.0,12
+doctorate,California Institute of Technology,USA,8.33,15
+doctorate,Princeton University,USA,7.67,18
+doctorate,Yale University,USA,6.67,13
+doctorate,Ludwig Maximilian University of Munich,Germany,6.17,8
+doctorate,Johns Hopkins University,USA,5.67,12
+doctorate,University of Göttingen,Germany,5.58,10
+doctorate,University of Munich,Germany,5.33,6
+doctorate,Stanford University,USA,5.0,10
+doctorate,Cornell University,USA,4.92,11
+doctorate,University of Oxford,United Kingdom,4.83,13
+doctorate,University of Vienna,Austria,4.67,7
+doctorate,Uppsala University,Sweden,4.5,5
+doctorate,University of Copenhagen,Denmark,4.17,6
+doctorate,University of Zurich,Switzerland,4.0,5
+doctorate,University of Strasbourg,France,3.92,7
+doctorate,Leiden University,Netherlands,3.58,7
+doctorate,University of Tokyo,Japan,3.58,8
+doctorate,ETH Zurich,Switzerland,3.58,6
+doctorate,Technical University of Munich,Germany,3.5,7
+doctorate,University of Würzburg,Germany,3.33,4
+doctorate,University of Rochester,USA,3.33,6
+doctorate,University of Pennsylvania,USA,3.17,5
+doctorate,University of Marburg,Germany,3.0,4
+doctorate,Utrecht University,Netherlands,3.0,4
+doctorate,University of Wisconsin-Madison,USA,2.83,7
+doctorate,University of Geneva,Switzerland,2.67,6
+doctorate,"University of California, Los Angeles",USA,2.5,5
+doctorate,University of Minnesota,USA,2.5,5
+doctorate,University of London,United Kingdom,2.5,3
+doctorate,Goethe University Frankfurt,Germany,2.42,5
+doctorate,University of Freiburg,Germany,2.33,3
+doctorate,University of Edinburgh,United Kingdom,2.33,4
+doctorate,Karolinska Institutet,Sweden,2.25,5
+doctorate,Technical University of Berlin,Germany,2.25,4
+doctorate,McGill University,Canada,2.25,5
+doctorate,Heidelberg University,Germany,2.08,4
+doctorate,University of Oslo,Norway,2.0,4
+doctorate,Leipzig University,Germany,2.0,4
+doctorate,Kyoto University,Japan,1.92,5
+doctorate,Stockholm University,Sweden,1.83,4
+doctorate,University of Buenos Aires,Argentina,1.83,3
+doctorate,University of Michigan,USA,1.83,4
+doctorate,Washington University in St. Louis,USA,1.83,3
+doctorate,University of Manchester,United Kingdom,1.83,3
+doctorate,Carnegie Mellon University,USA,1.83,4
+doctorate,University of Illinois,USA,1.58,4
+doctorate,University of Gottingen,Germany,1.58,4
+doctorate,Pierre and Marie Curie University,France,1.58,4
+doctorate,University of Erlangen–Nuremberg,Germany,1.5,2
+doctorate,University of Amsterdam,Netherlands,1.5,2
+doctorate,University of Kiel,Germany,1.5,2
+doctorate,University of Lyon,France,1.5,2
+doctorate,Nagoya University,Japan,1.5,5
+doctorate,University of Basel,Switzerland,1.5,2
+doctorate,University of Graz,Austria,1.5,2
+doctorate,Charles University,Czech Republic,1.5,3
+doctorate,University College London,United Kingdom,1.42,4
+doctorate,University of Birmingham,United Kingdom,1.33,2
+doctorate,New York University,USA,1.33,3
+doctorate,Lund University,Sweden,1.33,2
+doctorate,Osaka University,Japan,1.33,2
+doctorate,Humboldt University of Berlin,Germany,1.33,3
+doctorate,Karolinska Institute,Sweden,1.33,2
+doctorate,University of Groningen,Netherlands,1.33,2
+doctorate,Technion - Israel Institute of Technology,Israel,1.33,2
+doctorate,University of Helsinki,Finland,1.33,2
+doctorate,University of Tübingen,Germany,1.33,2
+doctorate,University of Toronto,Canada,1.25,3
+doctorate,P.N. Lebedev Physical Institute,Russia,1.17,4
+doctorate,London School of Economics,United Kingdom,1.17,3
+doctorate,University of Turin,Italy,1.17,3
+doctorate,Martin Luther University Halle-Wittenberg,Germany,1.0,1
+doctorate,Military Medical Academy,Russia,1.0,1
+doctorate,Saint Petersburg State University,Russia,1.0,2
+doctorate,Leningrad Physico-Technical Institute,Russia,1.0,1
+doctorate,Technical University of Budapest,Hungary,1.0,1
+doctorate,Universite Libre de Bruxelles,Belgium,1.0,1
+doctorate,University of Rostock,Germany,1.0,1
+doctorate,Université libre de Bruxelles,Belgium,1.0,1
+doctorate,University of Tartu,Estonia,1.0,1
+doctorate,New School for Social Research,USA,1.0,1
+doctorate,Ohio State University,USA,1.0,1
+doctorate,Complutense University of Madrid,Spain,1.0,2
+doctorate,Eotvos Lorand University,Hungary,1.0,1
+doctorate,Ghent University,Belgium,1.0,1
+doctorate,University of Bern,Switzerland,1.0,1
+doctorate,Catholic University of Leuven,Belgium,1.0,1
+doctorate,Imperial College London,United Kingdom,1.0,2
+doctorate,Kaiser Wilhelm Academy for Military Medical Education,Germany,1.0,1
+doctorate,Darmstadt University of Technology,Germany,1.0,1
+doctorate,University of Bordeaux,France,1.0,1
+doctorate,University of Breslau,Poland,1.0,1
+doctorate,"University of California, San Diego",USA,1.0,1
+doctorate,Case Western Reserve University,USA,0.83,2
+doctorate,University of Texas at Austin,USA,0.83,2
+doctorate,University of Washington,USA,0.83,2
+doctorate,University of Sheffield,United Kingdom,0.83,2
+doctorate,King's College London,United Kingdom,0.83,2
+doctorate,Rockefeller Institute,USA,0.83,2
+doctorate,University of Illinois Urbana-Champaign,USA,0.83,2
+doctorate,University of Pittsburgh,USA,0.83,2
+doctorate,University of Hamburg,Germany,0.75,2
+doctorate,University of Paris-Sud,France,0.67,2
+doctorate,Weizmann Institute of Science,Israel,0.67,2
+doctorate,Duke University,USA,0.67,2
+doctorate,Northwestern University,USA,0.58,2
+doctorate,University of Szeged,Hungary,0.5,1
+doctorate,Université Libre de Bruxelles,Belgium,0.5,1
+doctorate,University of Texas Southwestern Medical School,USA,0.5,1
+doctorate,Czech Technical University in Prague,Czech Republic,0.5,1
+doctorate,Collège de France,France,0.5,1
+doctorate,Karlsruhe Institute of Technology,Germany,0.5,1
+doctorate,"Institute of Solid State Physics, Russian Academy of Sciences",Russia,0.5,1
+doctorate,Australian National University,Australia,0.5,1
+doctorate,Aarhus University,Denmark,0.5,1
+doctorate,Boston University,USA,0.5,1
+doctorate,University of Texas Southwestern Medical Center,USA,0.5,1
+doctorate,University of Maryland,USA,0.5,1
+doctorate,University of Düsseldorf,Germany,0.5,1
+doctorate,University of Massachusetts Amherst,USA,0.5,1
+doctorate,University of Pavia,Italy,0.5,1
+doctorate,Western Reserve University,USA,0.5,1
+doctorate,"University of California, Irvine",USA,0.5,1
+doctorate,University of Colorado,USA,0.5,1
+doctorate,Technical University of Darmstadt,Germany,0.5,1
+doctorate,Radboud University Nijmegen,Netherlands,0.5,1
+doctorate,"Queen Mary College, University of London",United Kingdom,0.5,1
+doctorate,Osaka City University,Japan,0.5,1
+doctorate,University of Coimbra,Portugal,0.5,1
+doctorate,Tufts University,USA,0.5,1
+doctorate,University of Nottingham,United Kingdom,0.5,1
+doctorate,Technical University of Denmark,Denmark,0.33,1
+doctorate,Ioffe Institute,Russia,0.33,1
+doctorate,Moscow State University,Russia,0.33,1
+doctorate,University of Liverpool,United Kingdom,0.33,1
+doctorate,Indiana University,USA,0.33,1
+doctorate,Institute for Physical Problems,Russia,0.33,1
+doctorate,Carol Davila University of Medicine and Pharmacy,Romania,0.33,1
+doctorate,Aix-Marseille University,France,0.33,1
+doctorate,Catholic University of Louvain,Belgium,0.33,1
+doctorate,George Washington University,USA,0.33,1
+doctorate,Hokkaido University,Japan,0.33,1
+doctorate,Hebrew University of Jerusalem,Israel,0.33,1
+doctorate,Medical College of Virginia,USA,0.33,1
+doctorate,Lomonosov Moscow State University,Russia,0.33,1
+doctorate,University of Stuttgart,Germany,0.33,1
+doctorate,University of Tokushima,Japan,0.33,1
+doctorate,University of East Anglia,United Kingdom,0.33,1
+doctorate,University of Budapest,Hungary,0.33,1
+doctorate,TU Wien,Austria,0.33,1
+doctorate,Michigan State University,USA,0.33,1
+doctorate,Ohio University,USA,0.33,1
+doctorate,Tokyo Institute of Technology,Japan,0.33,1
+doctorate,University of Texas at Dallas,USA,0.33,1
+doctorate,University of Liege,Belgium,0.33,1
+doctorate,Brown University,USA,0.25,1
+doctorate,Carnegie Institute of Technology,USA,0.25,1
+doctorate,Ioffe Physico-Technical Institute,Russia,0.25,1
+doctorate,Rensselaer Polytechnic Institute,USA,0.25,1
+doctorate,University of Bonn,Germany,0.25,1
+doctorate,University of Montreal,Canada,0.25,1
+work,University of Cambridge,United Kingdom,18.5,31
+work,Harvard University,USA,16.33,32
+work,"University of California, Berkeley",USA,11.92,24
+work,University of Chicago,USA,10.92,16
+work,Massachusetts Institute of Technology,USA,9.25,21
+work,Columbia University,USA,7.5,13
+work,Cornell University,USA,7.17,11
+work,Stanford University,USA,7.08,16
+work,California Institute of Technology,USA,6.67,12
+work,University of Göttingen,Germany,5.5,6
+work,University of Paris,France,5.33,6
+work,University of Oxford,United Kingdom,5.17,10
+work,Yale University,USA,5.08,10
+work,University of Copenhagen,Denmark,5.0,6
+work,University of Pennsylvania,USA,4.83,9
+work,Bell Labs,USA,4.67,14
+work,Rockefeller Institute,USA,4.67,10
+work,MRC Laboratory of Molecular Biology,United Kingdom,4.42,12
+work,Carnegie Mellon University,USA,4.33,7
+work,Leiden University,Netherlands,4.33,6
+work,Princeton University,USA,4.33,9
+work,Institut Pasteur,France,4.0,8
+work,University of Berlin,Germany,4.0,5
+work,ETH Zurich,Switzerland,3.83,6
+work,Uppsala University,Sweden,3.5,4
+work,University of Washington,USA,3.42,8
+work,University of Munich,Germany,3.33,4
+work,University of Vienna,Austria,3.33,4
+work,Washington University in St. Louis,USA,3.33,8
+work,University of Virginia,USA,2.83,4
+work,Brookhaven National Laboratory,USA,2.75,7
+work,National Institutes of Health,USA,2.5,6
+work,"University of California, San Francisco",USA,2.5,4
+work,Technical University of Munich,Germany,2.5,3
+work,University of Zurich,Switzerland,2.5,4
+work,University of Freiburg,Germany,2.5,3
+work,Rockefeller University,USA,2.33,4
+work,University of Minnesota,USA,2.33,4
+work,Karolinska Institutet,Sweden,2.33,5
+work,University College London,United Kingdom,2.33,4
+work,University of Paris-Sud,France,2.0,3
+work,University of Hamburg,Germany,2.0,2
+work,University of Manchester,United Kingdom,2.0,4
+work,Stanford Linear Accelerator Center,USA,2.0,5
+work,Case Western Reserve University,USA,2.0,2
+work,CERN,Switzerland,2.0,3
+work,Kyoto University,Japan,2.0,5
+work,University of Würzburg,Germany,2.0,2
+work,University of Strasbourg,France,1.92,5
+work,University of Wisconsin-Madison,USA,1.83,5
+work,Cowles Commission,USA,1.83,3
+work,"University of California, San Diego",USA,1.83,4
+work,Institute for Physical Problems,Russia,1.83,3
+work,University of Edinburgh,United Kingdom,1.83,3
+work,University of Tokyo,Japan,1.75,3
+work,Australian National University,Australia,1.58,4
+work,University of Texas Southwestern Medical Center,USA,1.58,4
+work,University of Birmingham,United Kingdom,1.58,4
+work,Cold Spring Harbor Laboratory,USA,1.5,2
+work,Ludwig Maximilian University of Munich,Germany,1.5,2
+work,Johns Hopkins University,USA,1.5,4
+work,IBM Zurich Research Laboratory,Switzerland,1.5,4
+work,University of Liverpool,United Kingdom,1.5,2
+work,Physikalisch-Technische Reichsanstalt,Germany,1.5,2
+work,P.N. Lebedev Physical Institute,Russia,1.5,5
+work,University of Bristol,United Kingdom,1.33,2
+work,Basel Institute for Immunology,Switzerland,1.33,2
+work,University of Groningen,Netherlands,1.33,2
+work,University of Rochester,USA,1.33,4
+work,Lund University,Sweden,1.33,2
+work,University of Toronto,Canada,1.33,3
+work,Carnegie Institute of Technology,USA,1.33,2
+work,Max Planck Institute for Biophysical Chemistry,Germany,1.33,3
+work,Scripps Research,USA,1.33,3
+work,London School of Economics,United Kingdom,1.33,3
+work,King's College London,United Kingdom,1.33,2
+work,University of Innsbruck,Austria,1.33,2
+work,General Electric Research Laboratory,USA,1.25,2
+work,University of Bonn,Germany,1.25,2
+work,Northwestern University,USA,1.17,3
+work,Case School of Applied Science,USA,1.0,1
+work,Charles University,Czech Republic,1.0,1
+work,AGA,Sweden,1.0,1
+work,École des Mines de Paris,France,1.0,1
+work,"Wool Industries Research Association, Leeds",United Kingdom,1.0,2
+work,École supérieure de pharmacie de Paris,France,1.0,1
+work,University of Texas at Austin,USA,1.0,1
+work,University of Szeged,Hungary,1.0,1
+work,Children's Hospital Boston,USA,1.0,3
+work,University of Toulouse 1 Capitole,France,1.0,1
+work,European Molecular Biology Laboratory,Germany,1.0,3
+work,Finsen Medical Light Institute,Denmark,1.0,1
+work,Institute for Infectious Diseases,Germany,1.0,1
+work,Kaiser Wilhelm Institute for Biology,Germany,1.0,1
+work,University of Amsterdam,Netherlands,1.0,1
+work,University of Bern,Switzerland,1.0,1
+work,International Bureau of Weights and Measures,France,1.0,1
+work,Institute of Experimental Medicine,Russia,1.0,1
+work,Kaiser Wilhelm Institute for Chemistry,Germany,1.0,1
+work,Imperial Health Office,Germany,1.0,1
+work,University of Glasgow,United Kingdom,1.0,1
+work,Indian Medical Service,India,1.0,1
+work,J. R. Geigy AG,Switzerland,1.0,1
+work,International Monetary Fund,USA,1.0,1
+work,Indian Association for the Cultivation of Science,India,1.0,1
+work,University of Delhi,India,1.0,1
+work,University of Massachusetts Amherst,USA,1.0,2
+work,Ghent University,Belgium,1.0,1
+work,Hebrew University of Jerusalem,Israel,1.0,2
+work,Grenoble High Magnetic Field Laboratory,France,1.0,1
+work,University of Michigan,USA,1.0,1
+work,University of Oslo,Norway,1.0,2
+work,Ecole Normale Superieure,France,1.0,1
+work,University of Rome,Italy,1.0,1
+work,Hungarian Post Office Research Laboratory,Hungary,1.0,1
+work,University of Kiel,Germany,1.0,2
+work,University of Illinois,USA,1.0,3
+work,Institute for Biochemical Research,Argentina,1.0,1
+work,Institut du Radium,France,1.0,2
+work,Institut Pasteur de Tunis,Tunisia,1.0,1
+work,Karlsruhe Institute of Technology,Germany,1.0,1
+work,Max Planck Institute for Evolutionary Anthropology,Germany,1.0,1
+work,Royal Swedish Academy of Sciences,Sweden,1.0,1
+work,Royal Perth Hospital,Australia,1.0,2
+work,Rutgers University,USA,1.0,1
+work,Stockholm University,Sweden,1.0,2
+work,Massachusetts General Hospital,USA,1.0,2
+work,Terling Place,United Kingdom,1.0,1
+work,Swiss Patent Office,Switzerland,1.0,1
+work,Max Planck Institute of Biochemistry,Germany,1.0,3
+work,Lawrence Berkeley National Laboratory,USA,1.0,2
+work,Leipzig University,Germany,1.0,1
+work,Universite Libre de Bruxelles,Belgium,1.0,1
+work,US Naval Research Laboratory,USA,1.0,2
+work,Kaiser Wilhelm Institute for Medical Research,Germany,1.0,1
+work,National Institute for Medical Research,United Kingdom,1.0,2
+work,Rice University,USA,1.0,3
+work,"Rockefeller Foundation laboratories, New York",USA,1.0,1
+work,Osaka University,Japan,1.0,1
+work,Polytechnic Institute of Brooklyn,USA,1.0,1
+work,RWTH Aachen University,Germany,1.0,1
+work,Purdue University,USA,1.0,2
+work,McGill University,Canada,1.0,1
+work,National Bureau of Standards,USA,1.0,1
+work,National Bureau of Economic Research,USA,1.0,1
+work,Military hospitals in Algeria,Algeria,1.0,1
+work,National Research Council of Canada,Canada,1.0,1
+work,Utrecht University,Netherlands,1.0,2
+work,Niels Bohr Institute,Denmark,1.0,3
+work,"Valio Laboratory, Helsinki",Finland,1.0,1
+work,British Thomson-Houston,United Kingdom,1.0,1
+work,Brown University,USA,1.0,1
+work,University of Wisconsin–Madison,USA,1.0,1
+work,"Bayer, Elberfeld",Germany,1.0,1
+work,JILA,USA,0.92,3
+work,Nagoya University,Japan,0.92,3
+work,Vanderbilt University,USA,0.83,2
+work,"University of California, Los Angeles",USA,0.83,3
+work,National Institute of Standards and Technology,USA,0.83,2
+work,New York University,USA,0.83,2
+work,Indiana University,USA,0.83,2
+work,Duke University,USA,0.83,2
+work,University of Geneva,Switzerland,0.83,3
+work,École Normale Supérieure,France,0.83,2
+work,Carnegie Institution of Washington,USA,0.83,2
+work,Brandeis University,USA,0.67,2
+work,Dana-Farber Cancer Institute,USA,0.67,2
+work,"University of California, Irvine",USA,0.67,2
+work,Burroughs Wellcome,USA,0.67,2
+work,Bellevue Hospital,USA,0.67,2
+work,Technion - Israel Institute of Technology,Israel,0.67,2
+work,Mayo Clinic,USA,0.67,2
+work,CEA Saclay,France,0.67,2
+work,"Celltech, Bothell",USA,0.67,2
+work,Aarhus University,Denmark,0.5,1
+work,Abbiategrasso hospital,Italy,0.5,1
+work,American Science and Engineering,USA,0.5,1
+work,ESPCI Paris,France,0.5,2
+work,"Bergius private laboratory, Hanover",Germany,0.5,1
+work,BASF,Germany,0.5,1
+work,Université Libre de Bruxelles,Belgium,0.5,1
+work,"Birkbeck, University of London",United Kingdom,0.5,1
+work,China Academy of Traditional Chinese Medicine,China,0.5,1
+work,University of Sheffield,United Kingdom,0.5,1
+work,University of Leeds,United Kingdom,0.5,1
+work,"Veterans Administration Hospital, Bronx",USA,0.5,1
+work,Saint Petersburg State University,Russia,0.5,1
+work,Technical University of Berlin,Germany,0.5,1
+work,Stony Brook University,USA,0.5,1
+work,Standard Telecommunication Laboratories,United Kingdom,0.5,1
+work,Umeå University,Sweden,0.5,1
+work,"Institute for Radium Research, Vienna",Austria,0.5,1
+work,Polytechnic University of Milan,Italy,0.5,1
+work,Queen's University,Canada,0.5,1
+work,NASA Goddard Space Flight Center,USA,0.5,1
+work,Muséum national d'Histoire naturelle,France,0.5,1
+work,Milstead Laboratory of Chemical Enzymology,United Kingdom,0.5,1
+work,RAND Corporation,USA,0.5,1
+work,Saint Louis University,USA,0.5,1
+work,Royal Institute of Technology,Sweden,0.5,1
+work,Walter and Eliza Hall Institute of Medical Research,Australia,0.5,1
+work,Norwegian University of Science and Technology,Norway,0.5,2
+work,University of Barcelona,Spain,0.5,1
+work,Institute of Chemical Physics,Russia,0.5,1
+work,Lister Institute,United Kingdom,0.5,1
+work,Institute for Serum Research and Testing,Germany,0.5,1
+work,Los Alamos National Laboratory,USA,0.5,1
+work,Tufts University,USA,0.5,1
+work,EMI Central Research Laboratories,United Kingdom,0.5,1
+work,University of Nottingham,United Kingdom,0.5,1
+work,Cetus Corporation,USA,0.5,1
+work,University of Tubingen,Germany,0.5,1
+work,Chalk River Laboratories,Canada,0.5,1
+work,University of Toulouse,France,0.5,1
+work,Central Bureau of Statistics,Netherlands,0.5,1
+work,"Geneeskundig Laboratorium, Batavia",Indonesia,0.5,1
+work,Forschungszentrum Jülich,Germany,0.5,1
+work,Google DeepMind,United Kingdom,0.5,2
+work,University of British Columbia,Canada,0.5,1
+work,INFN Frascati National Laboratories,Italy,0.5,1
+work,University of Buenos Aires,Argentina,0.5,1
+work,University of Colorado Boulder,USA,0.5,1
+work,Institute for Advanced Study,USA,0.5,1
+work,University of Gottingen,Germany,0.5,1
+work,University of Aberdeen,United Kingdom,0.5,1
+work,Tokyo University of Science,Japan,0.5,1
+work,Marconi Wireless Telegraph Company,United Kingdom,0.5,1
+work,Kiel University,Germany,0.5,1
+work,Max Planck Institute for Physical Chemistry,Germany,0.5,1
+work,Max Planck Institute for Medical Research,Germany,0.5,1
+work,Texas Instruments,USA,0.5,1
+work,Max Planck Institute for Coal Research,Germany,0.5,1
+work,Peter Bent Brigham Hospital,USA,0.5,1
+work,Oak Ridge National Laboratory,USA,0.5,1
+work,University of Lyon,France,0.5,1
+work,University of Lisbon,Portugal,0.5,1
+work,Institute for Cancer Research,USA,0.5,1
+work,University of Massachusetts Medical School,USA,0.5,1
+work,University of Graz,Austria,0.5,1
+work,"Auguste Viktoria Hospital, Eberswalde",Germany,0.33,1
+work,Wadsworth Center,USA,0.33,1
+work,Asahi Kasei Corporation,Japan,0.33,1
+work,University of Sussex,United Kingdom,0.33,1
+work,University of Utah,USA,0.33,1
+work,Hokkaido University,Japan,0.33,1
+work,Vavilov State Optical Institute,Russia,0.33,1
+work,ICI Pharmaceuticals,United Kingdom,0.33,1
+work,Tokyo Metropolitan University,Japan,0.33,1
+work,Hercules Inc.,USA,0.33,1
+work,IBM Almaden Research Center,USA,0.33,1
+work,Syracuse University,USA,0.33,1
+work,TU Wien,Austria,0.33,1
+work,Royal College of Surgeons of England,United Kingdom,0.33,1
+work,St Mary's Hospital Medical School,United Kingdom,0.33,1
+work,Salk Institute,USA,0.33,1
+work,SUNY Downstate Medical Center,USA,0.33,1
+work,Nichia Corporation,Japan,0.33,1
+work,Weizmann Institute of Science,Israel,0.33,1
+work,Lebedev Physical Institute,Russia,0.33,1
+work,Tokyo Metropolitan Institute of Gerontology,Japan,0.33,1
+work,Karolinska Institute,Sweden,0.33,1
+work,Max Planck Institute of Biophysics,Germany,0.33,1
+work,Lawrence Livermore National Laboratory,USA,0.33,1
+work,Jackson Laboratory,USA,0.33,1
+work,Tokyo University of Education,Japan,0.33,1
+work,Tulane University,USA,0.33,1
+work,Carlsberg Laboratory,Denmark,0.33,1
+work,Catholic University of Louvain,Belgium,0.33,1
+work,Institut Français du Pétrole,France,0.33,1
+work,Exxon Research and Engineering Company,USA,0.33,1
+work,Chiron Corporation,USA,0.33,1
+work,University of Regensburg,Germany,0.33,1
+work,DuPont,USA,0.33,1
+work,University of North Carolina at Chapel Hill,USA,0.33,1
+work,Arizona State University,USA,0.33,1
+work,Imperial College London,United Kingdom,0.33,1
+work,University of Melbourne,Australia,0.33,1
+work,Janelia Farm Research Campus,USA,0.33,1
+work,Institut d'Optique,France,0.33,1
+work,Goethe University Frankfurt,Germany,0.33,1
+work,Fox Chase Cancer Center,USA,0.33,1
+work,Baylor College of Medicine,USA,0.25,1
+work,"Veterans Administration Hospital, New Orleans",USA,0.25,1
+work,Varian Associates,USA,0.25,1
+work,Ioffe Physico-Technical Institute,Russia,0.25,1
+work,Kitasato Institute,Japan,0.25,1
+work,Max Planck Institute for Extraterrestrial Physics,Germany,0.25,1
+work,Merck Institute for Therapeutic Research,USA,0.25,1
+work,Shimadzu Corporation,Japan,0.25,1
+work,Sony,Japan,0.25,1
+work,Monsanto,USA,0.25,1
+work,Max Planck Institute for Meteorology,Germany,0.25,1
+work,Max Planck Institute of Quantum Optics,Germany,0.25,1
+work,Geophysical Fluid Dynamics Laboratory,USA,0.25,1
+work,Heidelberg University,Germany,0.25,1
+work,University of Southern California,USA,0.25,1
+work,University of Missouri,USA,0.25,1
+work,University of Western Ontario,Canada,0.25,1
