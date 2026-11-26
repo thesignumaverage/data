@@ -1,0 +1,159 @@
+year,station,max_sustained_mph,max_gust_mph,gust_reported,rule_sustained,rule_gust,n_obs,source,sustained_over_20kt
+1948,Central Park,,,False,,,0,NCEI ISD,
+1948,LaGuardia,19.7,,False,False,,4,NCEI ISD,False
+1949,Central Park,,,False,,,0,NCEI ISD,
+1949,LaGuardia,8.1,,False,False,,4,NCEI ISD,False
+1950,Central Park,,,False,,,0,NCEI ISD,
+1950,LaGuardia,11.6,,False,False,,4,NCEI ISD,False
+1951,Central Park,,,False,,,0,NCEI ISD,
+1951,LaGuardia,13.9,,False,False,,4,NCEI ISD,False
+1952,Central Park,,,False,,,0,NCEI ISD,
+1952,LaGuardia,23.0,,False,True,,4,NCEI ISD,False
+1953,Central Park,,,False,,,0,NCEI ISD,
+1953,LaGuardia,16.1,,False,False,,4,NCEI ISD,False
+1954,Central Park,,,False,,,0,NCEI ISD,
+1954,LaGuardia,6.9,,False,False,,4,NCEI ISD,False
+1955,Central Park,,,False,,,0,NCEI ISD,
+1955,LaGuardia,24.2,,False,True,,4,NCEI ISD,True
+1956,Central Park,,,False,,,0,NCEI ISD,
+1956,LaGuardia,24.2,,False,True,,4,NCEI ISD,True
+1957,Central Park,,,False,,,0,NCEI ISD,
+1957,LaGuardia,19.7,,False,False,,4,NCEI ISD,False
+1958,Central Park,,,False,,,0,NCEI ISD,
+1958,LaGuardia,19.7,,False,False,,4,NCEI ISD,False
+1959,Central Park,,,False,,,0,NCEI ISD,
+1959,LaGuardia,20.8,,False,False,,4,NCEI ISD,False
+1960,Central Park,,,False,,,0,NCEI ISD,
+1960,LaGuardia,11.6,,False,False,,4,NCEI ISD,False
+1961,Central Park,,,False,,,0,NCEI ISD,
+1961,LaGuardia,11.6,,False,False,,4,NCEI ISD,False
+1962,Central Park,,,False,,,0,NCEI ISD,
+1962,LaGuardia,19.7,,False,False,,4,NCEI ISD,False
+1963,Central Park,,,False,,,0,NCEI ISD,
+1963,LaGuardia,15.0,,False,False,,4,NCEI ISD,False
+1964,Central Park,,,False,,,0,NCEI ISD,
+1964,LaGuardia,16.1,,False,False,,4,NCEI ISD,False
+1965,Central Park,3.4,,False,False,,1,NCEI ISD,False
+1965,LaGuardia,6.9,,False,False,,1,NCEI ISD,False
+1966,Central Park,3.4,,False,False,,1,NCEI ISD,False
+1966,LaGuardia,3.4,,False,False,,1,NCEI ISD,False
+1967,Central Park,4.7,,False,False,,1,NCEI ISD,False
+1967,LaGuardia,5.8,,False,False,,1,NCEI ISD,False
+1968,Central Park,3.4,,False,False,,1,NCEI ISD,False
+1968,LaGuardia,8.1,,False,False,,1,NCEI ISD,False
+1969,Central Park,3.4,,False,False,,1,NCEI ISD,False
+1969,LaGuardia,6.9,,False,False,,1,NCEI ISD,False
+1970,Central Park,8.1,,False,False,,1,NCEI ISD,False
+1970,LaGuardia,8.1,,False,False,,1,NCEI ISD,False
+1971,Central Park,19.7,,False,False,,1,NCEI ISD,False
+1971,LaGuardia,25.3,,False,True,,1,NCEI ISD,True
+1972,Central Park,6.9,,False,False,,1,NCEI ISD,False
+1972,LaGuardia,11.6,,False,False,,1,NCEI ISD,False
+1973,Central Park,5.8,,False,False,,1,NCEI ISD,False
+1973,LaGuardia,8.1,,False,False,,4,NCEI ISD,False
+1974,Central Park,8.1,,False,False,,1,NCEI ISD,False
+1974,LaGuardia,9.2,,False,False,,4,NCEI ISD,False
+1975,Central Park,15.0,,False,False,,1,NCEI ISD,False
+1975,LaGuardia,25.3,30.9,True,True,False,9,NCEI ISD,True
+1976,Central Park,9.2,,False,False,,1,NCEI ISD,False
+1976,LaGuardia,10.3,,False,False,,4,NCEI ISD,False
+1977,Central Park,5.8,,False,False,,1,NCEI ISD,False
+1977,LaGuardia,6.9,,False,False,,6,NCEI ISD,False
+1978,Central Park,11.6,,False,False,,1,NCEI ISD,False
+1978,LaGuardia,16.1,,False,False,,5,NCEI ISD,False
+1979,Central Park,10.3,,False,False,,1,NCEI ISD,False
+1979,LaGuardia,10.3,,False,False,,3,NCEI ISD,False
+1980,Central Park,8.1,,False,False,,1,NCEI ISD,False
+1980,LaGuardia,12.5,,False,False,,4,NCEI ISD,False
+1981,Central Park,,,False,,,0,NCEI ISD,
+1981,LaGuardia,9.2,,True,False,False,4,NCEI ISD,False
+1982,Central Park,,,False,,,0,NCEI ISD,
+1982,LaGuardia,15.0,24.2,True,False,False,4,NCEI ISD,False
+1983,Central Park,,,False,,,0,NCEI ISD,
+1983,LaGuardia,16.1,,False,False,,5,NCEI ISD,False
+1984,Central Park,,,False,,,0,NCEI ISD,
+1984,LaGuardia,11.6,,False,False,,4,NCEI ISD,False
+1985,Central Park,,,False,,,0,NCEI ISD,
+1985,LaGuardia,26.4,32.2,True,True,False,6,NCEI ISD,True
+1986,Central Park,,,False,,,0,NCEI ISD,
+1986,LaGuardia,20.8,28.9,True,False,False,4,NCEI ISD,False
+1987,Central Park,,,False,,,0,NCEI ISD,
+1987,LaGuardia,11.6,,False,False,,4,NCEI ISD,False
+1988,Central Park,,,False,,,0,NCEI ISD,
+1988,LaGuardia,17.2,,False,False,,4,NCEI ISD,False
+1989,Central Park,,,False,,,0,NCEI ISD,
+1989,LaGuardia,20.8,,True,False,False,6,NCEI ISD,False
+1990,Central Park,,,False,,,0,NCEI ISD,
+1990,LaGuardia,10.3,,False,False,,4,NCEI ISD,False
+1991,Central Park,,,False,,,0,NCEI ISD,
+1991,LaGuardia,12.8,,False,False,,4,NCEI ISD,False
+1992,Central Park,,,False,,,0,NCEI ISD,
+1992,LaGuardia,12.8,,False,False,,5,NCEI ISD,False
+1993,Central Park,,,False,,,0,NCEI ISD,
+1993,LaGuardia,20.8,29.8,True,False,False,4,NCEI ISD,False
+1994,Central Park,,,False,,,0,NCEI ISD,
+1994,LaGuardia,21.9,,True,False,False,4,NCEI ISD,False
+1995,Central Park,10.3,,False,False,,4,NCEI ISD,False
+1995,LaGuardia,17.2,22.8,True,False,False,4,NCEI ISD,False
+1996,Central Park,8.1,,False,False,,4,NCEI ISD,False
+1996,LaGuardia,8.1,,True,False,False,3,NCEI ISD,False
+1997,Central Park,26.4,,False,True,,4,NCEI ISD,True
+1997,LaGuardia,36.9,47.2,True,True,True,3,NCEI ISD,True
+1998,Central Park,17.2,,False,False,,4,NCEI ISD,False
+1998,LaGuardia,25.3,30.0,True,True,False,7,NCEI ISD,True
+1999,Central Park,9.2,,False,False,,4,NCEI ISD,False
+1999,LaGuardia,12.8,,False,False,,4,NCEI ISD,False
+2000,Central Park,10.3,17.2,True,False,False,3,NCEI ISD,False
+2000,LaGuardia,16.1,,True,False,False,3,NCEI ISD,False
+2001,Central Park,4.7,,True,False,False,3,NCEI ISD,False
+2001,LaGuardia,6.9,,False,False,,3,NCEI ISD,False
+2002,Central Park,9.2,,True,False,False,3,NCEI ISD,False
+2002,LaGuardia,17.2,20.8,True,False,False,3,NCEI ISD,False
+2003,Central Park,5.8,,False,False,,3,NCEI ISD,False
+2003,LaGuardia,8.1,,False,False,,3,NCEI ISD,False
+2004,Central Park,10.3,17.2,True,False,False,4,NCEI ISD,False
+2004,LaGuardia,20.8,31.1,True,False,False,9,NCEI ISD,False
+2005,Central Park,12.8,20.8,True,False,False,6,NCEI ISD,False
+2005,LaGuardia,19.7,28.9,True,False,False,5,NCEI ISD,False
+2006,Central Park,16.1,23.0,True,False,False,18,NCEI ISD,False
+2006,LaGuardia,19.7,27.7,True,False,False,5,NCEI ISD,False
+2007,Central Park,10.3,19.7,True,False,False,6,NCEI ISD,False
+2007,LaGuardia,12.8,,True,False,False,4,NCEI ISD,False
+2008,Central Park,9.2,,True,False,False,6,NCEI ISD,False
+2008,LaGuardia,17.2,21.9,True,False,False,4,NCEI ISD,False
+2009,Central Park,4.7,,False,False,,15,NCEI ISD,False
+2009,LaGuardia,5.8,,False,False,,5,NCEI ISD,False
+2010,Central Park,16.1,,True,False,False,10,NCEI ISD,False
+2010,LaGuardia,6.9,,True,False,False,4,NCEI ISD,False
+2011,Central Park,16.1,20.8,True,False,False,10,NCEI ISD,False
+2011,LaGuardia,11.4,,True,False,False,4,NCEI ISD,False
+2012,Central Park,5.8,,False,False,,3,NCEI ISD,False
+2012,LaGuardia,6.9,,False,False,,4,NCEI ISD,False
+2013,Central Park,9.2,20.8,True,False,False,3,NCEI ISD,False
+2013,LaGuardia,23.0,30.0,True,True,False,4,NCEI ISD,False
+2014,Central Park,6.9,,True,False,False,12,NCEI ISD,False
+2014,LaGuardia,9.2,,True,False,False,9,NCEI ISD,False
+2015,Central Park,5.8,,False,False,,3,NCEI ISD,False
+2015,LaGuardia,6.9,,False,False,,4,NCEI ISD,False
+2016,Central Park,8.1,,False,False,,3,NCEI ISD,False
+2016,LaGuardia,9.2,,False,False,,4,NCEI ISD,False
+2017,Central Park,5.8,,True,False,False,1,NCEI ISD,False
+2017,LaGuardia,9.2,,True,False,False,4,NCEI ISD,False
+2018,Central Park,,,False,,,0,NCEI ISD,
+2018,LaGuardia,21.9,31.1,True,False,False,4,NCEI ISD,False
+2019,Central Park,19.7,35.8,True,False,True,3,NCEI ISD,False
+2019,LaGuardia,27.7,42.5,True,True,True,4,NCEI ISD,True
+2020,Central Park,10.3,17.2,True,False,False,8,NCEI ISD,False
+2020,LaGuardia,13.9,18.3,True,False,False,6,NCEI ISD,False
+2021,Central Park,3.4,,False,False,,3,NCEI ISD,False
+2021,LaGuardia,5.8,,False,False,,4,NCEI ISD,False
+2022,Central Park,4.7,,False,False,,3,NCEI ISD,False
+2022,LaGuardia,5.8,,True,False,False,4,NCEI ISD,False
+2023,Central Park,9.2,19.7,True,False,False,3,NCEI ISD,False
+2023,LaGuardia,23.0,28.9,True,True,False,4,NCEI ISD,False
+2024,Central Park,6.9,,True,False,False,16,NCEI ISD,False
+2024,LaGuardia,6.9,,True,False,False,6,NCEI ISD,False
+2025,Central Park,11.4,26.4,True,False,False,3,NCEI GHCNh,False
+2025,LaGuardia,23.0,32.2,True,True,False,4,NCEI GHCNh,False
+2026,Central Park,19.6,39.1,True,False,True,2,NWS API (provisional),False
+2026,LaGuardia,33.4,43.7,True,True,True,3,NWS API (provisional),True
