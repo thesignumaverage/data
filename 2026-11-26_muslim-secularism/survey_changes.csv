@@ -1,0 +1,198 @@
+country,source,measure,year0,value0,year1,value1,change,threshold,verdict
+Albania,World Values Survey (QoG country averages),wvs_imprel,1998,2.74,2018,2.869,0.13,0.115,up
+Albania,World Values Survey (QoG country averages),wvs_confch,1998,2.614,2018,2.553,-0.062,0.115,no clear change
+Albania,World Values Survey (QoG country averages),wvs_godimp,1998,7.078,2018,9.223,2.145,0.289,up
+Azerbaijan,World Values Survey (QoG country averages),wvs_imprel,1997,3.097,2018,2.635,-0.462,0.115,down
+Azerbaijan,World Values Survey (QoG country averages),wvs_confch,1997,2.821,2018,2.975,0.153,0.115,up
+Azerbaijan,World Values Survey (QoG country averages),wvs_godimp,1997,8.669,2018,8.687,0.018,0.289,no clear change
+Bangladesh,World Values Survey (QoG country averages),wvs_imprel,1996,3.805,2018,3.932,0.127,0.115,up
+Bangladesh,World Values Survey (QoG country averages),wvs_confch,1996,3.838,2018,3.928,0.089,0.115,no clear change
+Bangladesh,World Values Survey (QoG country averages),wvs_godimp,1996,9.513,2018,9.661,0.148,0.289,no clear change
+Bosnia and Herzegovina,World Values Survey (QoG country averages),wvs_imprel,1998,3.015,2019,3.159,0.144,0.115,up
+Bosnia and Herzegovina,World Values Survey (QoG country averages),wvs_confch,1998,2.933,2019,2.66,-0.273,0.115,down
+Bosnia and Herzegovina,World Values Survey (QoG country averages),wvs_godimp,1998,7.037,2019,8.379,1.342,0.289,up
+Egypt,World Values Survey (QoG country averages),wvs_imprel,2001,3.972,2018,3.973,0.001,0.115,no clear change
+Egypt,World Values Survey (QoG country averages),wvs_confch,2001,3.319,2018,2.974,-0.345,0.115,down
+Egypt,World Values Survey (QoG country averages),wvs_godimp,2001,9.627,2018,9.957,0.33,0.289,up
+Indonesia,World Values Survey (QoG country averages),wvs_imprel,2001,3.98,2018,3.979,-0.001,0.115,no clear change
+Indonesia,World Values Survey (QoG country averages),wvs_confch,2001,3.714,2018,3.834,0.12,0.115,up
+Indonesia,World Values Survey (QoG country averages),wvs_godimp,2001,9.946,2018,9.72,-0.226,0.289,no clear change
+Iran (Islamic Republic of),World Values Survey (QoG country averages),wvs_imprel,2000,3.746,2020,3.591,-0.155,0.115,down
+Iran (Islamic Republic of),World Values Survey (QoG country averages),wvs_confch,2000,3.464,2020,3.049,-0.415,0.115,down
+Iran (Islamic Republic of),World Values Survey (QoG country averages),wvs_godimp,2000,9.563,2020,9.337,-0.226,0.289,no clear change
+Iraq,World Values Survey (QoG country averages),wvs_imprel,2004,3.93,2018,3.832,-0.098,0.115,no clear change
+Iraq,World Values Survey (QoG country averages),wvs_confch,2004,3.185,2018,2.714,-0.471,0.115,down
+Jordan,World Values Survey (QoG country averages),wvs_imprel,2001,3.95,2018,3.943,-0.007,0.115,no clear change
+Jordan,World Values Survey (QoG country averages),wvs_confch,2001,3.521,2018,2.944,-0.577,0.115,down
+Jordan,World Values Survey (QoG country averages),wvs_godimp,2001,9.973,2018,9.51,-0.463,0.289,down
+Kyrgyzstan,World Values Survey (QoG country averages),wvs_imprel,2003,2.954,2020,3.373,0.419,0.115,up
+Kyrgyzstan,World Values Survey (QoG country averages),wvs_confch,2003,2.897,2020,3.114,0.216,0.115,up
+Kyrgyzstan,World Values Survey (QoG country averages),wvs_godimp,2003,7.801,2020,9.316,1.515,0.289,up
+Morocco,World Values Survey (QoG country averages),wvs_imprel,2001,3.947,2021,3.874,-0.072,0.115,no clear change
+Morocco,World Values Survey (QoG country averages),wvs_confch,2001,3.976,2021,2.892,-1.084,0.115,down
+Morocco,World Values Survey (QoG country averages),wvs_godimp,2001,9.941,2021,8.982,-0.958,0.289,down
+Malaysia,World Values Survey (QoG country averages),wvs_imprel,2006,3.758,2018,3.619,-0.139,0.115,down
+Malaysia,World Values Survey (QoG country averages),wvs_confch,2006,3.445,2018,3.203,-0.243,0.115,down
+Malaysia,World Values Survey (QoG country averages),wvs_godimp,2006,8.073,2018,8.457,0.384,0.289,up
+Nigeria,World Values Survey (QoG country averages),wvs_imprel,1990,3.772,2018,3.918,0.147,0.115,up
+Nigeria,World Values Survey (QoG country averages),wvs_confch,1990,3.605,2018,3.556,-0.049,0.115,no clear change
+Nigeria,World Values Survey (QoG country averages),wvs_godimp,1990,9.728,2018,9.445,-0.284,0.289,no clear change
+Pakistan,World Values Survey (QoG country averages),wvs_imprel,1997,3.749,2018,3.852,0.103,0.115,no clear change
+Pakistan,World Values Survey (QoG country averages),wvs_confch,1997,3.192,2018,3.846,0.654,0.115,up
+Pakistan,World Values Survey (QoG country averages),wvs_godimp,1997,9.778,2018,9.526,-0.252,0.289,no clear change
+Turkey,World Values Survey (QoG country averages),wvs_imprel,1990,3.402,2018,3.477,0.075,0.115,no clear change
+Turkey,World Values Survey (QoG country averages),wvs_confch,1990,2.92,2018,2.871,-0.049,0.115,no clear change
+Turkey,World Values Survey (QoG country averages),wvs_godimp,1990,8.835,2018,8.138,-0.697,0.289,down
+Algeria,Arab Barometer published figures,not_religious,II,15.0,III,8.0,-7.0,3.7,down
+Algeria,Arab Barometer published figures,not_religious,III,8.0,V,15.0,7.0,3.7,up
+Algeria,Arab Barometer published figures,not_religious,V,15.0,VII,10.0,-5.0,3.8,down
+Algeria,Arab Barometer published figures,not_religious,II,15.0,V,15.0,0.0,4.1,no clear change
+Algeria,Arab Barometer published figures,not_religious,III,8.0,VII,10.0,2.0,3.3,no clear change
+Egypt,Arab Barometer published figures,not_religious,II,2.0,III,2.0,0.0,1.6,no clear change
+Egypt,Arab Barometer published figures,not_religious,III,2.0,V,10.0,8.0,2.7,up
+Egypt,Arab Barometer published figures,not_religious,V,10.0,VII,4.0,-6.0,2.9,down
+Egypt,Arab Barometer published figures,not_religious,II,2.0,V,10.0,8.0,2.7,up
+Egypt,Arab Barometer published figures,not_religious,III,2.0,VII,4.0,2.0,2.0,up
+Iraq,Arab Barometer published figures,not_religious,II,2.0,III,6.0,4.0,2.3,up
+Iraq,Arab Barometer published figures,not_religious,III,6.0,V,6.0,0.0,2.7,no clear change
+Iraq,Arab Barometer published figures,not_religious,V,6.0,VII,8.0,2.0,2.9,no clear change
+Iraq,Arab Barometer published figures,not_religious,II,2.0,V,6.0,4.0,2.3,up
+Iraq,Arab Barometer published figures,not_religious,III,6.0,VII,8.0,2.0,2.9,no clear change
+Jordan,Arab Barometer published figures,not_religious,II,6.0,III,5.0,-1.0,2.6,no clear change
+Lebanon,Arab Barometer published figures,not_religious,II,11.0,III,13.0,2.0,3.8,no clear change
+Lebanon,Arab Barometer published figures,not_religious,III,13.0,V,14.0,1.0,3.9,no clear change
+Lebanon,Arab Barometer published figures,not_religious,V,14.0,VII,19.0,5.0,4.3,up
+Lebanon,Arab Barometer published figures,not_religious,II,11.0,V,14.0,3.0,3.8,no clear change
+Lebanon,Arab Barometer published figures,not_religious,III,13.0,VII,19.0,6.0,4.2,up
+Libya,Arab Barometer published figures,not_religious,III,11.0,V,25.0,14.0,4.4,up
+Libya,Arab Barometer published figures,not_religious,V,25.0,VII,24.0,-1.0,5.0,no clear change
+Libya,Arab Barometer published figures,not_religious,III,11.0,VII,24.0,13.0,4.3,up
+Morocco,Arab Barometer published figures,not_religious,III,3.0,V,13.0,10.0,3.1,up
+Morocco,Arab Barometer published figures,not_religious,V,13.0,VII,6.0,-7.0,3.4,down
+Morocco,Arab Barometer published figures,not_religious,III,3.0,VII,6.0,3.0,2.4,up
+Palestine,Arab Barometer published figures,not_religious,II,4.0,III,7.0,3.0,2.6,up
+Palestine,Arab Barometer published figures,not_religious,III,7.0,V,8.0,1.0,3.0,no clear change
+Palestine,Arab Barometer published figures,not_religious,V,8.0,VII,4.0,-4.0,2.7,down
+Palestine,Arab Barometer published figures,not_religious,II,4.0,V,8.0,4.0,2.7,up
+Palestine,Arab Barometer published figures,not_religious,III,7.0,VII,4.0,-3.0,2.6,down
+Sudan,Arab Barometer published figures,not_religious,II,3.0,III,5.0,2.0,2.3,no clear change
+Sudan,Arab Barometer published figures,not_religious,III,5.0,V,9.0,4.0,2.9,up
+Sudan,Arab Barometer published figures,not_religious,II,3.0,V,9.0,6.0,2.7,up
+Tunisia,Arab Barometer published figures,not_religious,II,22.0,III,16.0,-6.0,4.5,down
+Tunisia,Arab Barometer published figures,not_religious,III,16.0,V,31.0,15.0,4.8,up
+Tunisia,Arab Barometer published figures,not_religious,V,31.0,VII,27.0,-4.0,5.2,no clear change
+Tunisia,Arab Barometer published figures,not_religious,II,22.0,V,31.0,9.0,5.1,up
+Tunisia,Arab Barometer published figures,not_religious,III,16.0,VII,27.0,11.0,4.7,up
+Algeria,Arab Barometer published figures,not_religious_youth,II,18.0,III,13.0,-5.0,8.3,no clear change
+Algeria,Arab Barometer published figures,not_religious_youth,III,13.0,V,24.0,11.0,8.9,up
+Algeria,Arab Barometer published figures,not_religious_youth,V,24.0,VII,17.0,-7.0,9.3,no clear change
+Algeria,Arab Barometer published figures,not_religious_youth,II,18.0,V,24.0,6.0,9.4,no clear change
+Algeria,Arab Barometer published figures,not_religious_youth,III,13.0,VII,17.0,4.0,8.2,no clear change
+Egypt,Arab Barometer published figures,not_religious_youth,III,2.0,V,18.0,16.0,6.7,up
+Egypt,Arab Barometer published figures,not_religious_youth,V,18.0,VII,6.0,-12.0,7.4,down
+Egypt,Arab Barometer published figures,not_religious_youth,III,2.0,VII,6.0,4.0,4.5,no clear change
+Iraq,Arab Barometer published figures,not_religious_youth,V,9.0,VII,10.0,1.0,6.8,no clear change
+Iraq,Arab Barometer published figures,not_religious_youth,II,2.0,V,9.0,7.0,5.2,up
+Jordan,Arab Barometer published figures,not_religious_youth,V,13.0,VII,5.0,-8.0,6.5,down
+Jordan,Arab Barometer published figures,not_religious_youth,II,8.0,V,13.0,5.0,7.1,no clear change
+Lebanon,Arab Barometer published figures,not_religious_youth,II,15.0,III,14.0,-1.0,8.1,no clear change
+Lebanon,Arab Barometer published figures,not_religious_youth,III,14.0,V,18.0,4.0,8.5,no clear change
+Lebanon,Arab Barometer published figures,not_religious_youth,V,18.0,VII,30.0,12.0,9.8,up
+Lebanon,Arab Barometer published figures,not_religious_youth,II,15.0,V,18.0,3.0,8.6,no clear change
+Lebanon,Arab Barometer published figures,not_religious_youth,III,14.0,VII,30.0,16.0,9.4,up
+Libya,Arab Barometer published figures,not_religious_youth,III,18.0,V,36.0,18.0,10.0,up
+Morocco,Arab Barometer published figures,not_religious_youth,III,4.0,V,22.0,18.0,7.5,up
+Morocco,Arab Barometer published figures,not_religious_youth,V,22.0,VII,10.0,-12.0,8.4,down
+Morocco,Arab Barometer published figures,not_religious_youth,III,4.0,VII,10.0,6.0,5.9,up
+Palestine,Arab Barometer published figures,not_religious_youth,II,6.0,III,8.0,2.0,5.9,no clear change
+Palestine,Arab Barometer published figures,not_religious_youth,III,8.0,V,11.0,3.0,6.8,no clear change
+Palestine,Arab Barometer published figures,not_religious_youth,V,11.0,VII,6.0,-5.0,6.4,no clear change
+Palestine,Arab Barometer published figures,not_religious_youth,II,6.0,V,11.0,5.0,6.4,no clear change
+Palestine,Arab Barometer published figures,not_religious_youth,III,8.0,VII,6.0,-2.0,5.9,no clear change
+Sudan,Arab Barometer published figures,not_religious_youth,II,5.0,III,8.0,3.0,5.7,no clear change
+Sudan,Arab Barometer published figures,not_religious_youth,III,8.0,V,10.0,2.0,6.6,no clear change
+Sudan,Arab Barometer published figures,not_religious_youth,V,10.0,VII,7.0,-3.0,6.4,no clear change
+Sudan,Arab Barometer published figures,not_religious_youth,II,5.0,V,10.0,5.0,6.1,no clear change
+Sudan,Arab Barometer published figures,not_religious_youth,III,8.0,VII,7.0,-1.0,6.1,no clear change
+Tunisia,Arab Barometer published figures,not_religious_youth,II,32.0,III,24.0,-8.0,10.3,no clear change
+Tunisia,Arab Barometer published figures,not_religious_youth,III,24.0,V,46.0,22.0,10.7,up
+Tunisia,Arab Barometer published figures,not_religious_youth,V,46.0,VII,30.0,-16.0,11.1,down
+Tunisia,Arab Barometer published figures,not_religious_youth,II,32.0,V,46.0,14.0,11.1,up
+Tunisia,Arab Barometer published figures,not_religious_youth,III,24.0,VII,30.0,6.0,10.2,no clear change
+Algeria,Arab Barometer published figures,religious_leaders_influence_govt,II,23.0,III,28.0,5.0,5.0,no clear change
+Algeria,Arab Barometer published figures,religious_leaders_influence_govt,III,28.0,V,42.0,14.0,5.4,up
+Algeria,Arab Barometer published figures,religious_leaders_influence_govt,II,23.0,V,42.0,19.0,5.3,up
+Egypt,Arab Barometer published figures,religious_leaders_influence_govt,II,63.0,III,19.0,-44.0,5.1,down
+Egypt,Arab Barometer published figures,religious_leaders_influence_govt,III,19.0,V,20.0,1.0,4.6,no clear change
+Egypt,Arab Barometer published figures,religious_leaders_influence_govt,V,20.0,VII,20.0,0.0,4.6,no clear change
+Egypt,Arab Barometer published figures,religious_leaders_influence_govt,II,63.0,V,20.0,-43.0,5.1,down
+Egypt,Arab Barometer published figures,religious_leaders_influence_govt,III,19.0,VII,20.0,1.0,4.6,no clear change
+Iraq,Arab Barometer published figures,religious_leaders_influence_govt,II,47.3,III,41.0,-6.3,5.7,down
+Iraq,Arab Barometer published figures,religious_leaders_influence_govt,III,41.0,V,48.0,7.0,5.7,up
+Iraq,Arab Barometer published figures,religious_leaders_influence_govt,V,48.0,VII,54.0,6.0,5.8,up
+Iraq,Arab Barometer published figures,religious_leaders_influence_govt,II,47.3,V,48.0,0.7,5.8,no clear change
+Iraq,Arab Barometer published figures,religious_leaders_influence_govt,III,41.0,VII,54.0,13.0,5.7,up
+Jordan,Arab Barometer published figures,religious_leaders_influence_govt,III,43.0,V,34.0,-9.0,5.6,down
+Jordan,Arab Barometer published figures,religious_leaders_influence_govt,V,34.0,VII,49.0,15.0,5.6,up
+Jordan,Arab Barometer published figures,religious_leaders_influence_govt,III,43.0,VII,49.0,6.0,5.7,up
+Lebanon,Arab Barometer published figures,religious_leaders_influence_govt,II,15.0,III,9.0,-6.0,3.7,down
+Lebanon,Arab Barometer published figures,religious_leaders_influence_govt,III,9.0,V,20.0,11.0,4.0,up
+Lebanon,Arab Barometer published figures,religious_leaders_influence_govt,V,20.0,VII,22.0,2.0,4.7,no clear change
+Lebanon,Arab Barometer published figures,religious_leaders_influence_govt,II,15.0,V,20.0,5.0,4.4,up
+Lebanon,Arab Barometer published figures,religious_leaders_influence_govt,III,9.0,VII,22.0,13.0,4.1,up
+Libya,Arab Barometer published figures,religious_leaders_influence_govt,III,28.0,V,29.0,1.0,5.2,no clear change
+Libya,Arab Barometer published figures,religious_leaders_influence_govt,V,29.0,VII,57.0,28.0,5.5,up
+Libya,Arab Barometer published figures,religious_leaders_influence_govt,III,28.0,VII,57.0,29.0,5.5,up
+Morocco,Arab Barometer published figures,religious_leaders_influence_govt,III,30.0,V,21.0,-9.0,5.0,down
+Morocco,Arab Barometer published figures,religious_leaders_influence_govt,V,21.0,VII,45.0,24.0,5.2,up
+Morocco,Arab Barometer published figures,religious_leaders_influence_govt,III,30.0,VII,45.0,15.0,5.5,up
+Palestine,Arab Barometer published figures,religious_leaders_influence_govt,V,36.0,VII,43.0,7.0,5.6,up
+Sudan,Arab Barometer published figures,religious_leaders_influence_govt,II,53.12,III,47.0,-6.1,5.8,down
+Sudan,Arab Barometer published figures,religious_leaders_influence_govt,III,47.0,V,52.0,5.0,5.8,no clear change
+Sudan,Arab Barometer published figures,religious_leaders_influence_govt,V,52.0,VII,62.0,10.0,5.7,up
+Sudan,Arab Barometer published figures,religious_leaders_influence_govt,II,53.12,V,52.0,-1.1,5.8,no clear change
+Sudan,Arab Barometer published figures,religious_leaders_influence_govt,III,47.0,VII,62.0,15.0,5.7,up
+Tunisia,Arab Barometer published figures,religious_leaders_influence_govt,III,24.0,V,24.0,0.0,4.9,no clear change
+Tunisia,Arab Barometer published figures,religious_leaders_influence_govt,V,24.0,VII,23.0,-1.0,4.9,no clear change
+Tunisia,Arab Barometer published figures,religious_leaders_influence_govt,III,24.0,VII,23.0,-1.0,4.9,no clear change
+Yemen,Arab Barometer published figures,religious_leaders_influence_govt,III,48.0,V,43.0,-5.0,5.7,no clear change
+Iran,GAMAAN,identify_atheist,2020,8.8,2023,6.5,-2.3,3.1,no clear change
+Iran,GAMAAN,identify_shia,2020,32.2,2023,37.9,5.7,5.5,up
+Iran,"Iranian Students Polling Agency (ISPA), as cited by the Iran",hijab_personal_matter,2006,35.0,2014,49.2,14.2,5.6,up
+Iran,Ministry of Culture (Values and Attitudes of Iranians),afterlife_accounting_agree,2003,94.8,2023,77.4,-17.4,2.0,down
+Iran,Ministry of Culture (Values and Attitudes of Iranians),congregational_prayer_always_or_mostly,2015,26.2,2023,18.5,-7.7,1.3,down
+Iran,Ministry of Culture (Values and Attitudes of Iranians),congregational_prayer_never,2015,17.3,2023,44.9,27.6,1.4,up
+Iran,Ministry of Culture (Values and Attitudes of Iranians),fast_always_or_mostly,2015,72.5,2023,51.5,-21.0,1.5,down
+Iran,Ministry of Culture (Values and Attitudes of Iranians),fast_never,2015,5.1,2023,27.4,22.3,1.1,up
+Iran,Ministry of Culture (Values and Attitudes of Iranians),hiring_ignore_religious_beliefs_agree,2003,48.4,2023,61.9,13.5,4.2,up
+Iran,Ministry of Culture (Values and Attitudes of Iranians),pray_always_or_mostly,2015,78.5,2023,54.8,-23.7,1.5,down
+Iran,Ministry of Culture (Values and Attitudes of Iranians),pray_never,2015,3.1,2023,22.2,19.1,1.0,up
+Iran,Ministry of Culture (Values and Attitudes of Iranians),separate_religion_politics_agree,2001,26.4,2023,72.9,46.5,1.4,up
+Iran,World Values Survey,atheist,2000,1.5,2020,1.3,-0.2,1.1,no clear change
+Iran,World Values Survey,attend_services_never,2000,4.1,2020,12.2,8.1,2.6,up
+Iran,World Values Survey,attend_services_weekly_or_more,2000,27.4,2020,26.1,-1.3,4.1,no clear change
+Iran,World Values Survey,god_importance_10,2000,83.6,2020,81.5,-2.1,3.5,no clear change
+Iran,World Values Survey,religion_very_important,2000,80.3,2020,70.5,-9.8,4.0,down
+Iran,World Values Survey,religion_very_or_rather_important,2000,95.4,2020,92.5,-2.9,2.3,down
+Iran,World Values Survey,religious_authorities_interpret_laws_essential_8to10,2005,26.4,2020,28.7,2.3,4.1,no clear change
+Iran,World Values Survey,religious_person,2000,94.9,2020,83.2,-11.7,3.0,down
+Turkey,KONDA Research and Consultancy,fast_regularly,2008,77.0,2021,67.2,-9.8,5.1,down
+Turkey,KONDA Research and Consultancy,headscarf_basortusu,2008,52.0,2018,53.0,1.0,4.5,no clear change
+Turkey,KONDA Research and Consultancy,konda_atheist,2008,1.0,2018,3.0,2.0,1.0,up
+Turkey,KONDA Research and Consultancy,konda_believer,2008,31.0,2024,34.0,3.0,4.1,no clear change
+Turkey,KONDA Research and Consultancy,konda_nonbeliever,2008,1.0,2018,2.0,1.0,1.0,up
+Turkey,KONDA Research and Consultancy,konda_nonbeliever_or_atheist,2011,2.1,2024,8.0,5.9,1.5,up
+Turkey,KONDA Research and Consultancy,konda_pious,2008,13.0,2024,12.0,-1.0,3.0,no clear change
+Turkey,KONDA Research and Consultancy,konda_religious,2008,55.0,2024,46.0,-9.0,4.4,down
+Turkey,KONDA Research and Consultancy,pray_never,2011,17.0,2021,24.0,7.0,4.6,up
+Turkey,KONDA Research and Consultancy,pray_regularly,2008,41.0,2021,44.0,3.0,5.7,no clear change
+Turkey,KONDA Research and Consultancy,women_not_covered,2011,37.0,2021,41.0,4.0,5.6,no clear change
+Turkey,TESEV; fieldwork Frekans Arastirma,religious_parties_should_exist,1999,24.6,2006,41.4,16.8,5.0,up
+Turkey,TESEV; fieldwork Frekans Arastirma,very_religious,1999,6.0,2006,13.0,7.0,3.1,up
+Turkey,TESEV; fieldwork Frekans Arastirma,want_sharia_state,1999,21.0,2006,9.0,-12.0,3.9,down
+Turkey,World Values Survey,attend_services_weekly_or_more,1990,34.7,2018,33.8,-0.9,5.0,no clear change
+Turkey,World Values Survey,god_importance_10,1990,71.3,2018,44.7,-26.6,4.9,down
+Turkey,World Values Survey,more_religious_in_office_agree,2001,52.6,2007,48.1,-4.5,4.5,no clear change
+Turkey,World Values Survey,politicians_unbelievers_unfit_agree,2001,57.3,2007,54.3,-3.0,4.5,no clear change
+Turkey,World Values Survey,religion_very_important,1990,61.2,2018,60.0,-1.2,5.1,no clear change
+Turkey,World Values Survey,religious_person,1990,74.6,2018,66.0,-8.6,4.7,down
